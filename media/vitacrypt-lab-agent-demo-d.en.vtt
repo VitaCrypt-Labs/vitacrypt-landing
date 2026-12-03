@@ -1,0 +1,110 @@
+WEBVTT
+
+1
+00:00:00.200 --> 00:00:06.950
+Meet Alex, a fictional person. All data in this demo is synthetic.
+
+2
+00:00:07.200 --> 00:00:12.950
+Real accounts are invite-only. In the demo, Alex's account already exists.
+
+3
+00:00:13.200 --> 00:00:19.952
+Alex adds the data they have: labs, DNA, a wearable,
+
+4
+00:00:20.202 --> 00:00:26.550
+surveys, a gut report and a city for air quality.
+
+5
+00:00:26.800 --> 00:00:34.213
+Today puts it in one place, with a map of the sources.
+
+6
+00:00:34.463 --> 00:00:44.430
+Each card links a result to other data and says how research covered it.
+
+7
+00:00:44.680 --> 00:00:51.579
+A new blood test arrives. The Lab Agent compares it
+
+8
+00:00:51.829 --> 00:00:59.710
+with earlier labs and DNA, then keeps the plan up to date.
+
+9
+00:00:59.960 --> 00:01:08.658
+Before it starts, the agent lists its seven fixed steps
+
+10
+00:01:08.908 --> 00:01:14.190
+and exactly what leaves VitaCrypt.
+
+11
+00:01:14.440 --> 00:01:19.790
+Nothing is checked until the box is ticked.
+
+12
+00:01:20.040 --> 00:01:30.538
+The agent works step by step: it reads the lab and compares results.
+
+13
+00:01:30.788 --> 00:01:42.077
+It searches PubMed and Europe PMC with gene, marker and topic names only.
+
+14
+00:01:42.327 --> 00:01:49.190
+Then it checks each paper against each claim.
+
+15
+00:01:49.440 --> 00:01:58.059
+The last plan is checked first: two markers moved away from range.
+
+16
+00:01:58.309 --> 00:02:06.390
+Supported habits are marked Cited; the rest stay a Hypothesis.
+
+17
+00:02:06.640 --> 00:02:10.485
+Questions go to a clinician sheet.
+
+18
+00:02:10.735 --> 00:02:17.590
+Alex chooses what to include and sends the link themselves.
+
+19
+00:02:17.840 --> 00:02:25.599
+The whole app follows: the plan is on Today,
+
+20
+00:02:25.849 --> 00:02:33.790
+and the new lab is in the profile and trends.
+
+21
+00:02:34.040 --> 00:02:42.881
+Eight weeks later. The habit log here is synthetic,
+
+22
+00:02:43.131 --> 00:02:50.190
+so the agent has something to learn from.
+
+23
+00:02:50.440 --> 00:03:05.270
+The next lab arrives and the agent runs the same steps.
+
+24
+00:03:05.520 --> 00:03:12.951
+Did the plan work? Vitamin D moved toward the range.
+
+25
+00:03:13.201 --> 00:03:21.962
+Homocysteine and LDL cholesterol did not, so the plan changes
+
+26
+00:03:22.212 --> 00:03:27.870
+and those questions go to the clinician.
+
+27
+00:03:28.120 --> 00:03:35.070
+Early-stage MVP, not medical advice. Try it at app.vitacrypt.xyz/demo.
+
