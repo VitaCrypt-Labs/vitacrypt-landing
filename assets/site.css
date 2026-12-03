@@ -237,13 +237,10 @@ input[type=checkbox]{width:22px;height:22px;min-height:0;accent-color:#fff;margi
 .k-ag{--kc:var(--agent);color:var(--agent)}.k-ev{--kc:var(--ink);color:var(--ink)}.k-gr{--kc:var(--dim)}
 .k-data::before{width:48px;height:8px;background:linear-gradient(90deg,var(--lab) 0 12.5%,var(--dna) 0 25%,var(--gut) 0 37.5%,var(--body) 0 50%,var(--wear) 0 62.5%,var(--chk) 0 75%,var(--sur) 0 87.5%,var(--air) 0)}
 .stat.ag b{color:var(--agent)}
-/* placeholder for app screens until the redesign ships */
-.ph{display:grid;place-items:center;align-content:center;gap:8px;aspect-ratio:9/16;max-height:320px;border:1.5px dashed var(--missing);border-radius:var(--r-tile);background:var(--tile);color:var(--missing);text-align:center;padding:16px;font:500 11px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase}
-.ph .ic{width:22px;height:22px}
-.ph b{display:block;font:600 14px/1.3 var(--font);letter-spacing:0;text-transform:none;color:var(--ink)}
-.strip figure .ph{aspect-ratio:9/16;max-height:240px}
-.ph{max-width:200px;max-height:300px}
-.strip.phs figure{flex-basis:150px}
+/* app screenshots */
+.shot{display:block}.shot img{display:block;width:100%;height:auto}
+.strip.phone figure{flex:0 0 200px}
+figure.one{max-width:260px}
 /* ring centre: N/8, no figure (app decision 27.11) */
 .ring .rc{font:600 26px/1 var(--font);fill:var(--ink)}.ring .rs{font:500 9px/1 var(--mono);fill:var(--dim);letter-spacing:.08em}
 /* drawn app card (home) */
