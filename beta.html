@@ -44,11 +44,11 @@
 .field .hint{margin-top:0}
 .checks{display:grid;gap:4px}
 .check{gap:0;margin:0;color:var(--dim);cursor:pointer}
-.check input{margin-top:11px}
+.check input{margin-top:10px}
 .seg{display:flex;gap:8px;flex-wrap:wrap}
 .seg label{display:inline-flex;gap:8px;align-items:center;min-height:48px;margin:0;border:1.5px solid var(--line);border-radius:var(--r-in);padding:0 16px;cursor:pointer;font-weight:400}
 .seg label:has(input:checked){border-color:var(--ink)}
-.seg input[type=radio]{width:20px;height:20px;min-height:0;margin:0;padding:0;accent-color:#fff}
+.seg input[type=radio]{width:24px;height:24px;min-height:0;margin:0;padding:0;accent-color:#fff}
 textarea{min-height:96px;resize:vertical}
 .consent{border-top:1px solid var(--line);padding-top:18px}
 .consent .check{color:var(--ink);font-size:16px}
@@ -122,10 +122,12 @@ textarea{min-height:96px;resize:vertical}
  <p class="small" style="margin-top:16px">If you have none of these yet, apply anyway: we invite you once the app is useful without labs. We invite in small groups and email you if you are invited.</p>
  <ul class="tags" aria-label="Terms"><li>Outside the EU and the UAE for now</li><li>Free, nothing is charged</li><li>No date promised</li></ul>
  <ol class="gates">
-  <li><time datetime="2026-12-31">31 Dec 2026</time><p><b>5 friends</b></p></li>
-  <li><time datetime="2027-01-31">31 Jan 2027</time><p><b>15 to 20 testers</b>, then a founding cohort.</p></li>
+  <li class="done"><span>Done</span><p><b>Founder test on real labs.</b> Finished.</p></li>
+  <li class="now"><span>Now</span><p><b>Redesign rollout</b> across the app and this site, and a <b>stronger backend and evidence search</b>.</p></li>
+  <li><span>Next</span><p><b>First beta testers</b>, friends first, in small groups.</p></li>
+ <li><span>Later</span><p><b>Founding cohort</b>: 100 places, USD 199 a year (planned, not charged).</p></li>
  </ol>
- <details><summary>Why outside the EU and the UAE</summary><div><p>For now we invite only people who live outside the EU and the UAE, until a data protection review is done. The beta is free; nothing is charged. The gates above are planned, and we cannot promise you a date.</p></div></details>
+ <details><summary>Why outside the EU and the UAE</summary><div><p>For now we invite only people who live outside the EU and the UAE, until a data protection review is done. The beta is free; nothing is charged. The steps above are planned, and we cannot promise you a date.</p></div></details>
 </div></section>
 
 <section id="apply"><div class="wrap narrow">
@@ -181,7 +183,7 @@ textarea{min-height:96px;resize:vertical}
       </div>
       <input class="honey" type="text" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="field consent">
-        <label class="check"><input type="checkbox" name="consent" id="f-consent" required>I agree that VitaCrypt stores my name, email and the answers above on its own server to review my application and contact me about the beta. I am not sharing any health data in this form. I can ask for deletion at any time at office@vitacrypt.xyz, and applications not invited within 6 months are deleted.</label>
+        <label class="check"><input type="checkbox" name="consent" id="f-consent" required>I agree that VitaCrypt stores my name, email and the answers above on its own server to review my application and contact me about the beta. I am not sharing any health data in this form. I can ask for deletion at any time at privacy@vitacrypt.xyz, and applications not invited within 6 months are deleted.</label>
       </div>
       <p class="nohealth">This form asks no health data: no lab values, diagnoses, medications, date of birth, sex or files.</p>
       <div>
@@ -281,7 +283,7 @@ textarea{min-height:96px;resize:vertical}
     status.className = 'status err';
     status.textContent = text;
     var p = document.createElement('span');
-    p.innerHTML = ' If it keeps failing, write to <a href="mailto:office@vitacrypt.xyz">office@vitacrypt.xyz</a>.';
+    p.innerHTML = ' If it keeps failing, write to <a href="mailto:marketing@vitacrypt.xyz">marketing@vitacrypt.xyz</a>.';
     status.appendChild(p);
     submit.disabled = false;
   }
