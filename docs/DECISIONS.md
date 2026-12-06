@@ -658,4 +658,4 @@ Verified live: `/index.html`→301→`/`; `/`→200; all pages 0 `cdn-cgi`, 0 `h
 - One address for data and privacy questions: privacy@vitacrypt.xyz (/data, beta consent). marketing@ (press, "Prefer email?", beta form error) and investors@ unchanged. The app still uses office@ (app repo).
 - F-15: nothing under 12px on the site; checkboxes and radios 24px in 44px rows; home Evidence labels stack in three columns at 900px and up.
 - Removed unused assets: old logo-rect/square images, the 30 s video, its poster and captions, nine old press screenshots and five old agent/app screenshots. Press-kit mark and wordmark are the app's current mark (same SVG as the app favicon).
-- Open: `media/vitacrypt-deck.pdf` (old 12-slide deck) is still served, unlinked.
+- `media/vitacrypt-deck.pdf` (old deck) deleted 6 Dec: all existing deck PDFs are outdated (Paul); new pitches get new PDFs.
