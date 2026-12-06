@@ -652,3 +652,10 @@ Verified live: `/index.html`→301→`/`; `/`→200; all pages 0 `cdn-cgi`, 0 `h
 - Why: Paul's audit request; the landing must match the redesigned app. Alternatives: token swap only (rejected, Paul wanted fewer screens); hero with an app screenshot (variant B, rejected: unreadable at hero size).
 - Fragile: tokens are a copy of the app's, not shared; proposal for Paul: one shared token file plus a diff check before deploy. The ring figure is a placeholder until the figure session's redraw is approved. Press screenshots and the demo video show the October app UI; re-shoot later. Search Console baseline was not taken before the change: compare impressions 28 days after against the 28 days before.
 - Backups of every replaced file: docs/round-9/*.20261126.bak.
+
+## 6 Dec 2026: status honest before the video and pitch update
+- What: «Where it stands» is the same four lines on home, /beta, /press, /investor (Done: founder test on real labs; Now: redesign rollout and a stronger backend and evidence search; Next: first beta testers, friends first; Later: founding cohort). `llms.txt` and /platform say the same. No dates: the 31 Dec 2026 and 31 Jan 2027 targets were dropped with the founder-test date (Paul 04.12). Success targets (3 of 5 finish a run, etc.) stay on /investor as undated targets.
+- One address for data and privacy questions: privacy@vitacrypt.xyz (/data, beta consent). marketing@ (press, "Prefer email?", beta form error) and investors@ unchanged. The app still uses office@ (app repo).
+- F-15: nothing under 12px on the site; checkboxes and radios 24px in 44px rows; home Evidence labels stack in three columns at 900px and up.
+- Removed unused assets: old logo-rect/square images, the 30 s video, its poster and captions, nine old press screenshots and five old agent/app screenshots. Press-kit mark and wordmark are the app's current mark (same SVG as the app favicon).
+- Open: `media/vitacrypt-deck.pdf` (old 12-slide deck) is still served, unlinked.
