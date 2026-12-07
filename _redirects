@@ -1,7 +1,11 @@
 # 03.12.2026: the old-design demo video was replaced; old links keep working
-/media/vitacrypt-lab-agent-demo.mp4 /media/vitacrypt-lab-agent-demo-d.mp4 302
-/media/vitacrypt-lab-agent-demo.en.vtt /media/vitacrypt-lab-agent-demo-d.en.vtt 302
-/media/vitacrypt-lab-agent-poster.jpg /media/vitacrypt-lab-agent-poster-d.jpg 302
+/media/vitacrypt-lab-agent-demo.mp4 /media/vitacrypt-lab-agent-demo-voice.mp4 302
+/media/vitacrypt-lab-agent-demo.en.vtt /media/vitacrypt-lab-agent-demo-voice.en.vtt 302
+/media/vitacrypt-lab-agent-poster.jpg /media/vitacrypt-lab-agent-poster-voice.jpg 302
 # 07.12.2026: new mark, one link preview for all pages
 /img/og-preview-v3.jpg /img/og-preview-v5.jpg 302
 /img/og-preview-v4.jpg /img/og-preview-v5.jpg 302
+# 07.12.2026: narrated demo video replaces the previous one
+/media/vitacrypt-lab-agent-demo-d.mp4 /media/vitacrypt-lab-agent-demo-voice.mp4 302
+/media/vitacrypt-lab-agent-demo-d.en.vtt /media/vitacrypt-lab-agent-demo-voice.en.vtt 302
+/media/vitacrypt-lab-agent-poster-d.jpg /media/vitacrypt-lab-agent-poster-voice.jpg 302
