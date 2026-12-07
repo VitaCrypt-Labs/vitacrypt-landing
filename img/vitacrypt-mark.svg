@@ -1,8 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="VitaCrypt">
-  <rect width="32" height="32" rx="7" fill="#070B1F"/>
-  <g transform="translate(4 4)" fill="none" stroke="#9DB2FF" stroke-width="1.8" stroke-linecap="round">
-    <path d="M7 2.5C7 7 17 7 17 12s-10 5-10 9.5"/>
-    <path d="M17 2.5C17 7 7 7 7 12s10 5 10 9.5"/>
-    <path d="M8.5 5h7M10.5 9.5h3M10.5 14.5h3M8.5 19h7"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="VitaCrypt"><rect width="512" height="512" rx="112" fill="#0C0C0E"/><g transform="translate(22 22) scale(3.6)"><path data-k="lab" d="M68.2 13.1A52 52 0 0 1 99.5 26.1" fill="none" stroke="#3F5AF0" stroke-width="15"/><path data-k="dna" d="M103.9 30.5A52 52 0 0 1 116.9 61.8" fill="none" stroke="#7E4FE8" stroke-width="15"/><path data-k="gut" d="M116.9 68.2A52 52 0 0 1 103.9 99.5" fill="none" stroke="#19C2B0" stroke-width="15"/><path d="M99.5 103.9A52 52 0 0 1 68.2 116.9" fill="none" stroke="#C8A070" stroke-width="15"/><path data-k="wear" d="M61.8 116.9A52 52 0 0 1 30.5 103.9" fill="none" stroke="#6FC3FF" stroke-width="15"/><path d="M26.1 99.5A52 52 0 0 1 13.1 68.2" fill="none" stroke="#EDE7D9" stroke-width="15"/><path data-k="sur" d="M13.1 61.8A52 52 0 0 1 26.1 30.5" fill="none" stroke="#E59BF0" stroke-width="15"/><path data-k="air" d="M30.5 26.1A52 52 0 0 1 61.8 13.1" fill="none" stroke="#7BD65A" stroke-width="15"/></g><path d="M154 166H242V178H222L272 312L316 178H296V166H352V178H333L275 356H251L178 178H154Z" fill="#F4EFE5"/></svg>
