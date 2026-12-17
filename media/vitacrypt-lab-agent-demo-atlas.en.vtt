@@ -1,0 +1,282 @@
+WEBVTT
+
+1
+00:00:00.350 --> 00:00:02.900
+This is Alex's health profile in VitaCrypt.
+
+2
+00:00:03.220 --> 00:00:05.869
+Alex is fictional and the data is synthetic:
+
+3
+00:00:05.869 --> 00:00:08.544
+blood tests, DNA, a gut report,
+
+4
+00:00:08.544 --> 00:00:10.823
+a wearable, questionnaires and local air.
+
+5
+00:00:11.683 --> 00:00:14.315
+In October, a lab showed low vitamin D
+
+6
+00:00:14.315 --> 00:00:16.298
+and high LDL cholesterol.
+
+7
+00:00:16.618 --> 00:00:18.700
+The Lab Agent gave Alex two habits:
+
+8
+00:00:18.700 --> 00:00:21.968
+nuts in place of one snack, and daylight before noon.
+
+9
+00:00:22.817 --> 00:00:24.518
+Now a new lab report is in,
+
+10
+00:00:24.518 --> 00:00:26.716
+and Alex asks the agent to check it.
+
+11
+00:00:27.550 --> 00:00:30.315
+Before it starts, the agent lists its seven steps.
+
+12
+00:00:30.635 --> 00:00:32.086
+The steps are fixed in code.
+
+13
+00:00:32.406 --> 00:00:35.230
+The AI model helps with wording and checks papers,
+
+14
+00:00:35.230 --> 00:00:37.061
+and it never picks the actions.
+
+15
+00:00:37.917 --> 00:00:39.702
+The check in this demo sends nothing.
+
+16
+00:00:40.022 --> 00:00:42.569
+With your own data, research databases get gene
+
+17
+00:00:42.569 --> 00:00:45.070
+and marker names and general topics.
+
+18
+00:00:45.390 --> 00:00:47.675
+The AI model gets coded facts,
+
+19
+00:00:47.675 --> 00:00:51.645
+such as LDL high and rising, plus genotype letters,
+
+20
+00:00:51.645 --> 00:00:54.193
+body measurements as below or above range,
+
+21
+00:00:54.193 --> 00:00:55.532
+sex and an age band.
+
+22
+00:00:55.852 --> 00:00:58.824
+It does not get your name, file or exact values.
+
+23
+00:00:59.683 --> 00:01:02.183
+The check starts only after Alex ticks the box
+
+24
+00:01:02.183 --> 00:01:03.285
+and taps the button.
+
+25
+00:01:03.605 --> 00:01:06.118
+Then the agent goes through its seven steps in order.
+
+26
+00:01:08.083 --> 00:01:09.985
+The October plan has not worked yet.
+
+27
+00:01:10.305 --> 00:01:11.579
+LDL rose again,
+
+28
+00:01:11.579 --> 00:01:14.538
+but Alex swapped the snack on only a few days,
+
+29
+00:01:14.538 --> 00:01:15.785
+so that habit stays.
+
+30
+00:01:16.650 --> 00:01:18.558
+Alex got daylight on most days,
+
+31
+00:01:18.558 --> 00:01:21.666
+and vitamin D still fell from 16 to 14.
+
+32
+00:01:21.986 --> 00:01:24.030
+So the agent suggests a different habit
+
+33
+00:01:24.030 --> 00:01:25.709
+and a question for the clinician.
+
+34
+00:01:26.550 --> 00:01:29.196
+The new plan has three habits and one repeat test.
+
+35
+00:01:29.516 --> 00:01:31.139
+The nut swap is marked Cited,
+
+36
+00:01:31.139 --> 00:01:33.708
+because papers the agent found supported it.
+
+37
+00:01:34.028 --> 00:01:36.355
+Greens or legumes for homocysteine,
+
+38
+00:01:36.355 --> 00:01:37.649
+another blood marker,
+
+39
+00:01:37.649 --> 00:01:41.655
+and fish or eggs for vitamin D are marked Hypothesis:
+
+40
+00:01:41.655 --> 00:01:44.072
+no cited study has confirmed them yet.
+
+41
+00:01:44.917 --> 00:01:47.239
+Alex can open the searches behind the plan.
+
+42
+00:01:47.559 --> 00:01:49.211
+Each one shows why it was made
+
+43
+00:01:49.211 --> 00:01:51.085
+and how many papers came back.
+
+44
+00:01:51.405 --> 00:01:54.004
+The demo replays research recorded earlier,
+
+45
+00:01:54.004 --> 00:01:56.538
+so every visitor sees the same studies.
+
+46
+00:01:57.383 --> 00:02:00.004
+Questions for the clinician go on a separate page.
+
+47
+00:02:00.324 --> 00:02:01.500
+Alex leaves one out
+
+48
+00:02:01.500 --> 00:02:03.719
+and previews what the clinician will see.
+
+49
+00:02:04.039 --> 00:02:05.995
+Then Alex creates a private link
+
+50
+00:02:05.995 --> 00:02:07.166
+to send to the clinician.
+
+51
+00:02:07.486 --> 00:02:09.278
+VitaCrypt sends nothing itself.
+
+52
+00:02:10.117 --> 00:02:12.856
+The habit log for the next eight weeks is simulated.
+
+53
+00:02:13.176 --> 00:02:14.932
+Then another lab report arrives.
+
+54
+00:02:15.783 --> 00:02:17.648
+Now the agent checks the plan
+
+55
+00:02:17.648 --> 00:02:18.718
+it made eight weeks earlier.
+
+56
+00:02:19.038 --> 00:02:20.300
+Homocysteine went up.
+
+57
+00:02:20.620 --> 00:02:22.976
+Alex did the habit for it on most days,
+
+58
+00:02:22.976 --> 00:02:24.329
+so the agent changes it
+
+59
+00:02:24.329 --> 00:02:26.276
+and adds a question for the clinician.
+
+60
+00:02:26.596 --> 00:02:27.877
+LDL rose again,
+
+61
+00:02:27.877 --> 00:02:30.748
+and Alex swapped the snack on only a few days.
+
+62
+00:02:31.068 --> 00:02:35.058
+Vitamin D rose from 14 to 19, closer to the range,
+
+63
+00:02:35.058 --> 00:02:36.857
+and the agent keeps that habit.
+
+64
+00:02:37.717 --> 00:02:40.403
+Ten of fourteen markers are out of range now.
+
+65
+00:02:40.723 --> 00:02:43.427
+The next plan has five habits, seven questions
+
+66
+00:02:43.427 --> 00:02:46.479
+for the clinician and two dates for repeat tests.
+
+67
+00:02:47.317 --> 00:02:49.212
+VitaCrypt is at an early stage
+
+68
+00:02:49.212 --> 00:02:51.316
+and does not give medical advice.
+
+69
+00:02:51.636 --> 00:02:53.633
+Try the demo without signing up,
+
+70
+00:02:53.633 --> 00:02:57.013
+at app.vitacrypt.xyz/demo.
+
