@@ -20,7 +20,7 @@ a{color:inherit}img,video{max-width:100%;height:auto;display:block}
 .vh{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 /* type: 14/16/20/28/40, 64 on the desktop hero only */
 h1,h2,h3,.wm,.h-num{font-family:var(--font);font-weight:750;font-variation-settings:"FLAR" 100,"VOLM" 60;letter-spacing:-.02em;text-wrap:balance}
-h1{font-size:40px;line-height:1.08}h2{font-size:28px;line-height:1.14}h3{font-size:18px;line-height:1.25;letter-spacing:-.01em}
+h1{font-size:40px;line-height:1.08}h1+.lead{margin-top:16px}h2{font-size:28px;line-height:1.14}h3{font-size:18px;line-height:1.25;letter-spacing:-.01em}
 .lead{font-size:16px;margin-top:12px;max-width:60ch;text-wrap:pretty}p{text-wrap:pretty}
 .small,.cap,small,.mono,figcaption,.hint{font-size:14px;line-height:1.45;color:var(--soft)}
 .mono{font-weight:600}
@@ -133,6 +133,8 @@ details{border-top:1px solid var(--line);margin-top:16px}
 details>summary{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;cursor:pointer;font-weight:600;list-style:none}
 details>summary::-webkit-details-marker{display:none}
 details>summary::after{content:"";width:10px;height:10px;border-right:2.5px solid;border-bottom:2.5px solid;transform:rotate(45deg) translate(-3px,-3px);margin-right:6px;flex:0 0 auto}
+details+details{margin-top:0}
+section .wrap>.tb,.map+.tb{margin-top:10px}
 details[open]>summary::after{transform:rotate(-135deg) translate(-3px,-3px)}
 details>div{padding:4px 0 16px;font-size:14px}
 details table{width:100%;border-collapse:collapse;font-size:14px}
@@ -244,17 +246,18 @@ input[type=checkbox],input[type=radio]{width:24px;height:24px;min-height:0;accen
 @media (min-width:900px){
  .wrap{padding:0 32px}
  .top nav{display:flex}.menu{display:none}.top .btn,.top .btn.p{display:inline-flex}.drawer{display:none!important}
- h1{font-size:64px;line-height:1.02}h2{font-size:40px;line-height:1.1}h3{font-size:20px}.lead{font-size:20px;line-height:1.45}
+ h1{font-size:64px;line-height:1.04}h1+.lead{margin-top:20px}h2{font-size:40px;line-height:1.1}h3{font-size:20px}.lead{font-size:20px;line-height:1.45}
  section{padding:44px 0}.hero{padding:44px 0}
  .hero .split{display:grid;grid-template-columns:1fr 480px;column-gap:56px;align-items:center}.hero .map{margin:0}
  .two{grid-template-columns:5fr 7fr;gap:56px;align-items:start}.two .rows,.two .gates{margin-top:0}
  .home .two{grid-template-columns:1fr 1fr;align-items:center}.card{margin-left:auto}
  .rail.ag{grid-template-rows:repeat(4,auto);grid-auto-flow:column;grid-auto-columns:1fr;column-gap:40px}.rail.ag>li:nth-child(4)::after{display:none}
  .tile{padding:24px}
+ .strip figure{flex-basis:208px}
  .lbl3{padding:24px 0}.lbl3 li{padding:0 28px}
  .grid.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.grid.g4,.stats,.nums,.nums.n2{grid-template-columns:repeat(4,minmax(0,1fr))}
  section .wrap:not(.two)>.rows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:40px;padding:8px 24px}section .wrap:not(.two)>.rows>li:nth-child(2){border-top:0}
- section .wrap:not(.two)>.rows:has(>li:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}section .wrap:not(.two)>.rows:has(>li:nth-child(3):last-child)>li{border-top:0}section .narrow>.rows:has(>li:nth-child(3):last-child){grid-template-columns:1fr!important}section .narrow>.rows:has(>li:nth-child(3):last-child)>li+li{border-top:1px solid var(--line)!important}
+ section .wrap:not(.two)>.rows:has(>li:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))}section .wrap:not(.two)>.rows:has(>li:nth-child(3):last-child)>li{border-top:0}
  .rail:not(.ag){grid-auto-flow:column;grid-auto-columns:1fr;column-gap:28px;padding:20px 24px}.rail:not(.ag)>li{grid-template-columns:1fr;align-content:start;gap:12px;padding:0}.rail:not(.ag)>li:not(:last-child)::after{left:56px;right:-16px;top:21px;bottom:auto;width:auto;height:2px}
  .hflow{grid-template-columns:repeat(var(--n,3),minmax(0,1fr));column-gap:32px}.hflow li+li{margin-top:0}.hflow li+li::before{left:-24px;top:50%;transform:translateY(-50%) rotate(-45deg)}
  .wgw thead th{height:auto}.wgw thead th span{writing-mode:horizontal-tb;transform:none;white-space:normal}.wgw thead th:first-child,.wgw tbody th{width:220px}.wgw .hd{margin:0 6px 0 0}.wgw{padding:10px 24px}.vs{padding:10px 28px}
