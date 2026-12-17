@@ -197,7 +197,7 @@
   <li><span class="sq"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><div><h3>Encrypted at rest, with a key our server holds</h3><p>Not end-to-end. Delete destroys the key.</p></div></li>
   <li><span class="sq"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></span><div><h3>Real labs open with the free beta</h3><p>Outside the EU and the UAE for now.</p></div></li>
  </ul>
- <p class="note"><b>Zero data retention</b> is requested from the provider, not confirmed. Reading an uploaded lab is a separate Claude call; older insight cards send more. See <a href="/data">Your data</a>.</p>
+ <p class="note"><b>Zero data retention</b> is requested from the provider, not confirmed. Reading an uploaded lab is a separate Claude call; insight cards and the deep check send more. See <a href="/data">Your data</a>.</p>
  <details><summary>Privacy in full</summary><div>
   <p><b>The demo is synthetic.</b> The live demo runs on a fictional person's data. Each visitor gets a private copy that is deleted after 7 days.</p>
   <p><b>The model sees a coded minimum.</b> The Lab Agent's seven steps send coded facts only to the language model (Anthropic's Claude), such as "vitamin D, low, steady" and a gene code. No name, email, exact values or file text. Zero data retention terms are requested from the provider, not confirmed.</p>
@@ -205,7 +205,7 @@
   <p><b>Logs carry no content.</b> The agent's step log records which step ran, when and how long it took. No values, no prompts.</p>
   <p><b>Encrypted at rest.</b> Health data is stored encrypted under a per-user key held by our server, which unwraps it to run the agent. Client-held keys are roadmap. Deleting your data destroys that key.</p>
   <p><b>Real labs open with the free beta.</b> Uploading your own lab results opens to beta testers in small groups, outside the EU and the UAE until a data protection review is done. The demo cannot upload files.</p>
-  <p>Older insight cards elsewhere in the app still send a fuller profile than the agent does. The table of what leaves the app is on <a href="/data">Your data</a>.</p>
+  <p>Insight cards and the deep check send a fuller profile than these seven steps do. The table of what leaves the app is on <a href="/data">Your data</a>.</p>
  </div></details>
 </div></section>
 

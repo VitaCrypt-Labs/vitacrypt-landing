@@ -119,7 +119,7 @@
  </ul>
  <details><summary>Full wording: privacy and limits</summary><div>
   <p>The Lab Agent's seven steps send coded facts only to the language model, never a name, file or exact values. Reading an uploaded lab is a separate step: the report text goes to Anthropic's Claude with lines we recognise as personal removed. Values, sex, age, test date and lab name stay, and the removal can miss a name printed without a label.</p>
-  <p>Insight cards send a fuller profile than the Lab Agent: lab and body values, DNA variants, symptoms, questionnaire scores, sex and a 5-year age band, but no name, email, city or coordinates. Older insight cards may send more.</p>
+  <p>Insight cards and the deep check send a fuller profile than the Lab Agent: lab and body values, DNA variants, symptoms, questionnaire scores, sex and a 5-year age band, but no name, email, city or coordinates.</p>
   <p>Health data is encrypted at rest under a per-user key held by our server. The server unwraps that key to run the agent; client-held keys are roadmap. Deleting data destroys that key. Zero data retention terms are requested from the model provider, not confirmed.</p>
   <p>Supplements appear only as official reference values with their source, never as a dose.</p>
  </div></details>
