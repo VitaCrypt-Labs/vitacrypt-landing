@@ -3,7 +3,7 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://vitacrypt.xyz/</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://vitacrypt.xyz/beta</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -25,7 +25,7 @@
   </url>
   <url>
     <loc>https://vitacrypt.xyz/press</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -47,7 +47,7 @@
   </url>
   <url>
     <loc>https://vitacrypt.xyz/investor.html</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
