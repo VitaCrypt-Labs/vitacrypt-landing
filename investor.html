@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#0C0C0E">
-<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#E3ECF5">
+<meta name="color-scheme" content="light">
 
 <!-- Primary SEO -->
 <title>VitaCrypt for Investors · Your whole health in one profile</title>
@@ -29,8 +29,8 @@
 <meta property="og:url" content="https://vitacrypt.xyz/investor.html">
 <meta property="og:title" content="VitaCrypt for Investors">
 <meta property="og:description" content="Early-stage MVP from a solo, self-funded founder: one health profile and a Lab Agent that follows up on every blood test. Numbers, plan and the raise.">
-<meta property="og:image" content="https://vitacrypt.xyz/img/og-preview-v5.jpg">
-<meta property="og:image:secure_url" content="https://vitacrypt.xyz/img/og-preview-v5.jpg">
+<meta property="og:image" content="https://vitacrypt.xyz/img/og-preview-v6.jpg">
+<meta property="og:image:secure_url" content="https://vitacrypt.xyz/img/og-preview-v6.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -43,7 +43,7 @@
 <meta name="twitter:url" content="https://vitacrypt.xyz/investor.html">
 <meta name="twitter:title" content="VitaCrypt for Investors">
 <meta name="twitter:description" content="Early-stage MVP from a solo, self-funded founder: one health profile and a Lab Agent that follows up on every blood test. Numbers, plan and the raise.">
-<meta name="twitter:image" content="https://vitacrypt.xyz/img/og-preview-v5.jpg">
+<meta name="twitter:image" content="https://vitacrypt.xyz/img/og-preview-v6.jpg">
 <meta name="twitter:image:alt" content="VitaCrypt · Your whole health in one profile">
 
 <!-- Schema.org structured data -->
@@ -85,7 +85,7 @@
       "name": "VitaCrypt for Investors",
       "isPartOf": {"@id": "https://vitacrypt.xyz/#website"},
       "about": {"@id": "https://vitacrypt.xyz/#organization"},
-      "primaryImageOfPage": "https://vitacrypt.xyz/img/og-preview-v5.jpg",
+      "primaryImageOfPage": "https://vitacrypt.xyz/img/og-preview-v6.jpg",
       "description": "Investor overview for VitaCrypt: labs, DNA, wearables, air and more in one health profile, read together and looked up in published research. The opportunity, why now, where we lead, the measured numbers and the plan.",
       "inLanguage": "en-US"
     }
@@ -105,34 +105,26 @@
   });
 </script>
 
+<!-- Fonts and shared styles (light only, tokens from the app) -->
+<link rel="preload" href="/assets/fonts/commissioner-v24-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=7">
 <style>
 .stage{margin-bottom:16px}
-.mkt{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center;margin-top:16px}
-.mkt svg{width:100%;height:auto}
-.mkt li{padding:8px 0 8px 20px;position:relative;}.mkt li::before{content:"";position:absolute;left:0;top:14px;width:10px;height:10px;border-radius:50%}.mkt .kt::before{border:2px solid var(--missing)}.mkt .ks::before{border:2px solid var(--ink)}.mkt .ko::before{background:var(--ink)}
-.mkt li{border-bottom:1px solid var(--line)}.mkt li:last-child{border:0}
-.mkt b{font:600 20px/1.1 var(--font);font-variant-numeric:tabular-nums}.mkt span{display:block;font-size:13px;color:var(--dim);line-height:1.35;margin-top:2px}.mkt small{font-size:12px;color:var(--ink)}
-@media(min-width:900px){.mkt{grid-template-columns:200px 1fr;max-width:640px}}
-.jump{display:flex;flex-wrap:wrap;gap:0 16px;margin-top:8px}
-.mx{display:grid;gap:12px;margin-top:20px}
-.mx>li{background:var(--tile);border-radius:var(--r-tile);padding:16px;display:grid;gap:10px}
-.mx .cmp{display:grid;gap:12px}
-.mx .cmp p{font-size:14px;color:var(--dim)}.mx .cmp p.us{color:var(--ink)}
-.mx .cmp .mono{display:block;margin-bottom:6px}
-.mx .chips{margin-top:8px;gap:6px}
-.mx .ev{margin:0 6px 6px 0}
-.ask{border:1.5px solid var(--ink)}
-.ask b{display:block;font:600 28px/1.15 var(--font);letter-spacing:-.02em}
-.note .ev{margin-right:6px}
-.contact-mail{font:600 20px/1.3 var(--font)}
-@media(min-width:700px){.mx .cmp{grid-template-columns:1fr 1fr;gap:24px}}
+.mkt{display:grid;gap:20px;align-items:center;margin-top:16px;background:var(--card);border-radius:var(--r);padding:20px}
+.mkt svg{width:100%;max-width:180px;height:auto}
+.mkt li{padding:12px 0 12px 26px;position:relative;border-bottom:1px solid var(--line)}.mkt li:last-child{border:0}
+.mkt li::before{content:"";position:absolute;left:0;top:17px;width:14px;height:14px;border-radius:50%}.mkt .kt::before{border:2px solid var(--edge);background:var(--pale)}.mkt .ks::before{background:var(--lab)}.mkt .ko::before{background:var(--ink)}
+.mkt b{font-weight:750;font-size:20px;line-height:1.1}.mkt span{display:block;font-size:14px;line-height:1.4;margin-top:2px}
+@media(min-width:600px){.mkt{grid-template-columns:200px 1fr;gap:32px;max-width:720px;padding:24px}}
+.jump{display:flex;flex-wrap:wrap;gap:0 18px;margin-top:8px}
+.tile.ask{background:var(--navy);color:#fff}.tile.ask .small{color:var(--onnavy)}
+.ask b{display:block;font-weight:750;font-variation-settings:"FLAR" 100,"VOLM" 60;font-size:28px;line-height:1.15;letter-spacing:-.02em;margin-top:6px}
+.note .ev{margin:0 8px 4px 0}
+.contact-mail{font-size:20px}
+.jump{grid-column:1/-1}
+@media(min-width:900px){h1{font-size:52px}.hero .two{grid-template-columns:1fr 1fr;row-gap:20px}.jump{margin-top:0;border-top:1px solid var(--line);padding-top:8px}.two .gates li{grid-template-columns:150px 1fr}}
 </style>
-<!-- Fonts and shared styles (dark only, tokens from the app) -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=6">
-<script src="/assets/site.js?v=5" defer></script>
+<script src="/assets/site.js?v=6" defer></script>
 </head>
 <body>
 <header class="top"><div class="wrap"><a class="wm" href="/"><img src="/img/vitacrypt-mark.svg" alt="" width="24" height="24"><span>Vita<i>Crypt</i></span></a><nav aria-label="Main"><a href="/agent">Lab Agent</a><a href="/platform.html">How it works</a><a href="/data">Your data</a><a href="/investor.html" aria-current="page">Investors</a></nav><a class="btn p" href="https://app.vitacrypt.xyz/demo">Try the demo</a><button class="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></header>
@@ -144,7 +136,6 @@
   <h1>Your whole health, read together. An agent that acts on it.</h1>
   <p class="lead">VitaCrypt reads eight kinds of health data as one profile, checks every link against research, and stays with the person day by day until the next lab shows what worked.</p>
   <div class="cta"><a class="btn p big" href="mailto:investors@vitacrypt.xyz?subject=VitaCrypt%20call%20with%20the%20founder">Talk to the founder<small>investors@vitacrypt.xyz</small></a><a class="tb" href="https://app.vitacrypt.xyz/demo">Try the live demo</a><a class="tb" href="/agent#demo">Watch the demo · 3 min</a></div>
-  <nav class="jump" aria-label="Jump to section"><a class="tb" href="#thesis">Opportunity</a><a class="tb" href="#why">Why now</a><a class="tb" href="#moat">Where we lead</a><a class="tb" href="#traction">The numbers</a><a class="tb" href="#founder">Founder</a><a class="tb" href="#raise">The plan</a></nav>
  </div>
  <div>
   <ul class="rows" style="margin-top:0">
@@ -152,10 +143,11 @@
   </ul>
   <details><summary>The agent in full</summary><div><p>The whole app is the agent. <b>When a new lab arrives,</b> its Lab Agent compares it with the last one and returns a plan: each item marked Cited, Hypothesis or Ask your clinician, and a dated retest. <b>Until the next lab</b> it brings a step for each day. Five missed days bring an easier version, bad air brings an indoor version of an outdoor walk, and halfway to the retest it asks how the plan is going. <b>The next lab</b> gives each habit a verdict. You start each lab check with a tap. Reminders start once you switch them on; sharing and orders need a tap each time. It never diagnoses. Pre-revenue, no outside users yet, and we say so.</p></div></details>
  </div>
+ <nav class="jump" aria-label="Jump to section"><a class="tb" href="#thesis">Opportunity</a><a class="tb" href="#why">Why now</a><a class="tb" href="#moat">Where we lead</a><a class="tb" href="#traction">The numbers</a><a class="tb" href="#founder">Founder</a><a class="tb" href="#raise">The plan</a></nav>
 </div></section>
 
 <section id="thesis"><div class="wrap">
- <p class="kick k-gr">The problem</p><h2>Your health lives in a dozen apps. The patterns live between them.</h2>
+ <h2>Your health lives in a dozen apps. The patterns live between them.</h2>
  <p class="lead">DNA in one report, labs in a PDF, sleep in a watch app, and the air you breathe in none of them.</p>
  <ol class="rows r3">
   <li><span class="sdots scat" aria-hidden="true"><i class="lab"></i><i class="dna"></i><i class="gut"></i><i class="body"></i><i class="wear"></i><i class="chk"></i><i class="sur"></i><i class="air"></i></span><div><h3>Fragments</h3><p class="small">DNA, labs, sleep and local air are rarely read together.</p></div></li><li><span class="sq"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg></span><div><h3>Dashboards without follow up</h3><p class="small">A lab report or a chat answer usually ends there.</p></div></li><li><span class="sq pl"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3V4zM8 17h11"/></svg></span><div><h3>Trust</h3><p class="small">Advice mixes studies with guesses and sales.</p></div></li>
@@ -168,7 +160,7 @@
  </ul>
  <h3 style="margin-top:32px">Market, bottom-up, at USD 199 a year</h3>
  <div class="mkt">
-  <svg viewBox="0 0 180 180" role="img" aria-label="Nested circles: 42 million people with DNA results, 19 million of them with a wearable, 100 founding members"><circle cx="90" cy="90" r="86" fill="var(--tile)" stroke="var(--missing)" stroke-width="2"/><circle cx="90" cy="118" r="58" fill="var(--tile2)" stroke="var(--ink)" stroke-width="2"/><circle cx="90" cy="160" r="7" fill="var(--ink)"/></svg>
+  <svg viewBox="0 0 180 180" role="img" aria-label="Nested circles: 42 million people with DNA results, 19 million of them with a wearable, 100 founding members"><circle cx="90" cy="90" r="86" fill="var(--pale)" stroke="var(--edge)" stroke-width="2"/><circle cx="90" cy="118" r="58" fill="var(--lab)" stroke="var(--ink)" stroke-width="2"/><circle cx="90" cy="160" r="7" fill="var(--ink)"/></svg>
   <ul>
    <li class="kt"><b>~42M</b><span>TAM: people who hold consumer DNA results</span><small>USD 8.4B a year</small></li>
    <li class="ks"><b>~19M</b><span>SAM: those who also own a wearable</span><small>USD 3.8B a year</small></li>
@@ -194,7 +186,7 @@
 </div></section>
 
 <section id="why"><div class="wrap">
- <p class="kick k-gr">Why now</p><h2>People already pay for their health data, and now they ask AI about it.</h2>
+ <h2>People already pay for their health data, and now they ask AI about it.</h2>
  <p class="lead">Consumers buy DNA kits, wearables and lab panels, and a growing share asks a chatbot what the results mean.</p>
  <ul class="nums n2"><li><b>32%</b><span>of US adults used an AI chatbot for health in 2025</span><small>Rock Health, double 2024</small></li><li><b>$2.5B</b><span>Function Health valuation at its $298M Series B</span><small><a href="https://techcrunch.com/2025/11/19/function-health-closes-298m-series-b-at-a-2-5b-valuation-launches-medical-intelligence" target="_blank" rel="noopener">TechCrunch, 19 Nov 2025</a></small></li><li><b>$30M</b><span>Superpower Series A</span><small>Apr 2025, over $300M post</small></li><li><b>6.9M</b><span>people hit by the 23andMe breach</span><small>2023, then settlements and a bankruptcy sale in 2025</small></li>
  </ul>
@@ -206,7 +198,7 @@
 </div></section>
 
 <section id="moat"><div class="wrap">
- <p class="kick k-gr">Where we lead</p><h2>We found no other app that joins genes, local air and a plan check.</h2>
+ <h2>We found no other app that joins genes, local air and a plan check.</h2>
  <p class="lead">Each part exists somewhere: InsideTracker reads labs, DNA and wearables together, and Longevity Grok checks its forecasts on new results. Others lead on reach, devices and capital.</p>
  <table class="vs us1">
   <thead><tr><th scope="col"></th><th scope="col">VitaCrypt</th><th scope="col">Four apps we compared</th></tr></thead>
@@ -237,7 +229,7 @@
 </div></section>
 
 <section id="traction"><div class="wrap">
- <p class="kick k-gr">Traction</p><h2>Measured numbers, and what we have not measured yet.</h2>
+ <h2>Measured numbers, and what we have not measured yet.</h2>
  <p class="lead">Pre-revenue, with no outside users yet, so no user numbers to claim.</p>
  <ul class="nums n2"><li><b>4,124</b><span>automated tests passed</span><small>Whole app, 10 Dec 2026, 0 failed</small></li><li class="ag"><b>23.5 s</b><span>median time of one lab check</span><small>Range 15 to 78 s, 21 runs</small></li><li class="ag"><b>$0.055</b><span>model cost of one lab check</span><small>21 runs, synthetic data, Dec 2026</small></li><li class="ag"><b>1 tap</b><span>human in the loop</span><small>A person starts every lab check</small></li>
  </ul>
@@ -258,7 +250,7 @@
 </div></section>
 
 <section id="founder"><div class="wrap two">
- <div><p class="kick k-gr">Team</p><h2>Solo founder, with the gaps covered by design.</h2>
+ <div><h2>Solo founder, with the gaps covered by design.</h2>
  <p class="lead">Paul Burg built the platform, the Lab Agent and the live demo alone. M.Sc. in environmental science, PhD coursework (ABD) in Sustainable Development. Earlier: a mix of employment and own start-ups. <a class="tb" href="https://www.linkedin.com/in/paul-burg" rel="noopener">LinkedIn</a></p>
  <details><summary>How it was built, and the gaps in full</summary><div><p>Built with AI coding tools; every claim here is checked against the live app.</p><p><b>Gap: clinical.</b> No clinician on the team. Clinical markers go to Ask your clinician; no diagnoses, no doses. Seeking a clinical advisor.</p><p><b>Gap: security and legal.</b> Safety rules live in code, tests and logs, not promises. A data protection review comes before any EU or UAE users.</p></div></details></div>
  <ul class="rows" style="margin-top:0">
@@ -267,7 +259,7 @@
 </div></section>
 
 <section id="raise"><div class="wrap two">
- <div><p class="kick k-gr">The ask</p><h2>Where it stands, then 100 founding members.</h2>
+ <div><h2>Where it stands, then 100 founding members.</h2>
  <p class="lead">The beta is free. Each step passes before the next opens; targets may change.</p>
  <div class="tile ask" style="margin-top:20px"><h3>The ask</h3><b>USD 500K post-money SAFE</b><p class="small" style="margin-top:8px">USD 5.5M cap, 15 months of runway, first close from USD 300K. Most of it goes to the team: an ML engineer, a data engineer and a data scientist. Pre-revenue and self-funded until now.</p></div></div>
  <ol class="gates" style="margin-top:0">

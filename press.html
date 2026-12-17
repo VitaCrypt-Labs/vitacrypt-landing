@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#0C0C0E">
-<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#E3ECF5">
+<meta name="color-scheme" content="light">
 <title>Press kit · VitaCrypt</title>
 <meta name="description" content="VitaCrypt press kit: short descriptions, facts, timeline and logos. Early-stage MVP. Screenshots and a demo video.">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -16,7 +16,7 @@
 <meta property="og:url" content="https://vitacrypt.xyz/press">
 <meta property="og:title" content="VitaCrypt press kit">
 <meta property="og:description" content="Descriptions, facts, timeline and logos.">
-<meta property="og:image" content="https://vitacrypt.xyz/img/og-preview-v5.jpg">
+<meta property="og:image" content="https://vitacrypt.xyz/img/og-preview-v6.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@vita_crypt">
 
@@ -29,21 +29,18 @@
   gtag('config', 'G-NGT34ZL8HV', { anonymize_ip: true, cookie_flags: 'SameSite=None;Secure' });
 </script>
 
-<!-- Fonts and shared styles (dark only, tokens from the app) -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=6">
-<script src="/assets/site.js?v=5" defer></script>
+<!-- Fonts and shared styles (light only, tokens from the app) -->
+<link rel="preload" href="/assets/fonts/commissioner-v24-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=7">
+<script src="/assets/site.js?v=6" defer></script>
 <style>
-.copybox{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
-.copybox p{font-size:16px;color:var(--ink)}
-.copybox .btn{min-height:44px;padding:0 20px}
-.steps{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;counter-reset:s}
-.steps li{display:flex;align-items:center;gap:8px;font-size:14px}
-.steps li::before{counter-increment:s;content:counter(s);width:28px;height:28px;border-radius:50%;background:var(--agent);color:var(--bg);display:grid;place-items:center;font-size:12px;font-weight:600}
+.copybox{display:flex;flex-direction:column;align-items:flex-start;gap:14px}
+.steps{display:flex;flex-wrap:wrap;gap:10px 18px;margin-top:14px;counter-reset:s}
+.steps li{display:flex;align-items:center;gap:8px}
+.steps li::before{counter-increment:s;content:counter(s);width:30px;height:30px;border-radius:9px;background:var(--navy);color:#fff;display:grid;place-items:center;font-size:14px;font-weight:700}
 .logos{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
-.logos a{display:grid;place-items:center;min-height:88px;min-width:88px;padding:12px;background:var(--tile);border-radius:var(--r-tile)}
+.logos img{height:64px;width:auto}
+.logos a{display:grid;place-items:center;min-height:96px;min-width:96px;padding:14px;background:var(--card);border-radius:var(--r)}
 </style>
 </head>
 <body>
@@ -56,7 +53,7 @@
 </div></section>
 
 <section id="about"><div class="wrap">
- <p class="kick k-gr">Copy</p><h2>Copy you can use</h2>
+ <h2>Copy you can use</h2>
  <div class="tile copybox" style="margin-top:20px">
   <h3>One line</h3>
   <p data-copy>VitaCrypt joins your DNA, labs, body and wearable readings, check-ins and local air into one health profile, and its Lab Agent follows up on every new blood test.</p>
@@ -73,7 +70,7 @@
 </div></section>
 
 <section id="facts"><div class="wrap">
- <p class="kick k-gr">Facts</p><h2>At a glance</h2>
+ <h2>At a glance</h2>
  <div class="stats">
   <div class="stat"><b>Early</b><span>Stage</span><small>Early-stage. Pre-revenue, self-funded.</small></div>
   <div class="stat"><b>USD 199</b><span>Planned price a year</span><small>First 100 members. A plan, not charged yet.</small></div>
@@ -126,13 +123,13 @@
 </div></section>
 
 <section id="screens"><div class="wrap">
- <p class="kick k-gr">Screens</p><h2>Screenshots and video</h2>
- <div class="strip phone" aria-label="App screenshots from the live demo"><figure><a class="shot" href="/img/app/d-run.jpg"><img src="/img/app/d-run.jpg" alt="Lab Agent result for a new lab: whether the last plan worked, with markers against their ranges" width="750" height="1334" loading="lazy" decoding="async"></a><figcaption>One run</figcaption></figure><figure><a class="shot" href="/img/app/d-plan.jpg"><img src="/img/app/d-plan.jpg" alt="Lab Agent plan: habits marked Cited or Hypothesis and a repeat test" width="750" height="1334" loading="lazy" decoding="async"></a><figcaption>The plan</figcaption></figure><figure><a class="shot" href="/img/app/d-learn.jpg"><img src="/img/app/d-learn.jpg" alt="The next lab checks the previous plan against the habit log" width="750" height="1334" loading="lazy" decoding="async"></a><figcaption>Next lab check</figcaption></figure><figure><a class="shot" href="/img/app/d-doctor.jpg"><img src="/img/app/d-doctor.jpg" alt="Short sheet of questions and values for a clinician" width="750" height="1334" loading="lazy" decoding="async"></a><figcaption>Clinician sheet</figcaption></figure><figure><a class="shot" href="/img/app/d-agent.jpg"><img src="/img/app/d-agent.jpg" alt="Lab Agent tab in the demo: a new lab waiting to be checked" width="750" height="1334" loading="lazy" decoding="async"></a><figcaption>The Lab Agent tab</figcaption></figure><figure><a class="shot" href="/img/app/d-today.jpg"><img src="/img/app/d-today.jpg" alt="Today screen in the demo with links found in the data" width="750" height="1334" loading="lazy" decoding="async"></a><figcaption>Today</figcaption></figure><figure><a class="shot" href="/img/app/d-outbound.jpg"><img src="/img/app/d-outbound.jpg" alt="Log of what was sent out of VitaCrypt" width="750" height="1334" loading="lazy" decoding="async"></a><figcaption>What left VitaCrypt</figcaption></figure></div>
+ <h2>Screenshots and video</h2>
+ <div class="strip phone" aria-label="App screenshots from the live demo"><figure><a class="shot" href="/img/app/a-run.jpg"><img src="/img/app/a-run.jpg" alt="Lab Agent result for a new lab: whether the last plan worked, with markers against their ranges" width="750" height="1334" loading="lazy" decoding="async"></a><figcaption>One run</figcaption></figure><figure><a class="shot" href="/img/app/a-plan.jpg"><img src="/img/app/a-plan.jpg" alt="Lab Agent plan: habits marked Cited or Hypothesis and a repeat test" width="750" height="1334" loading="lazy" decoding="async"></a><figcaption>The plan</figcaption></figure><figure><a class="shot" href="/img/app/a-learn.jpg"><img src="/img/app/a-learn.jpg" alt="The next lab checks the previous plan against the habit log" width="750" height="1334" loading="lazy" decoding="async"></a><figcaption>Next lab check</figcaption></figure><figure><a class="shot" href="/img/app/a-doctor.jpg"><img src="/img/app/a-doctor.jpg" alt="Short sheet of questions and values for a clinician" width="750" height="1334" loading="lazy" decoding="async"></a><figcaption>Clinician sheet</figcaption></figure><figure><a class="shot" href="/img/app/a-agent.jpg"><img src="/img/app/a-agent.jpg" alt="Lab Agent tab in the demo: a new lab waiting to be checked" width="750" height="1334" loading="lazy" decoding="async"></a><figcaption>The Lab Agent tab</figcaption></figure><figure><a class="shot" href="/img/app/a-today.jpg"><img src="/img/app/a-today.jpg" alt="Today screen in the demo with links found in the data" width="750" height="1334" loading="lazy" decoding="async"></a><figcaption>Today</figcaption></figure><figure><a class="shot" href="/img/app/a-outbound.jpg"><img src="/img/app/a-outbound.jpg" alt="Log of what was sent out of VitaCrypt" width="750" height="1334" loading="lazy" decoding="async"></a><figcaption>What left VitaCrypt</figcaption></figure></div>
  <p class="cap">Select a screen to open the full file. Fictional person, synthetic data; may be used for coverage. <a href="/media/vitacrypt-lab-agent-demo-voice.mp4">Demo video (MP4)</a>, narrated by a synthetic voice, with English subtitles; also on the <a href="/agent">Lab Agent page</a>.</p>
 </div></section>
 
 <section id="logos"><div class="wrap">
- <p class="kick k-gr">Logos</p><h2>Logos</h2>
+ <h2>Logos</h2>
  <div class="logos">
   <a href="/img/vitacrypt-mark.svg" download><img src="/img/vitacrypt-mark.svg" alt="VitaCrypt mark, SVG" width="64" height="64"></a>
   <a href="/img/vitacrypt-mark-512.png" download><img src="/img/vitacrypt-mark-512.png" alt="VitaCrypt mark, PNG 512 px" width="64" height="64"></a>
@@ -141,7 +138,7 @@
 </div></section>
 
 <section id="contact"><div class="wrap">
- <p class="kick k-gr">Contact</p><h2>Contact</h2>
+ <h2>Contact</h2>
  <p style="margin-top:12px">Paul Burg, founder: <a href="mailto:marketing@vitacrypt.xyz">marketing@vitacrypt.xyz</a> · <a href="https://t.me/paul_burg">t.me/paul_burg</a> · <a href="https://x.com/vita_crypt">@vita_crypt</a></p>
 </div></section>
 </main>

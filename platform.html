@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#0C0C0E">
-<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#E3ECF5">
+<meta name="color-scheme" content="light">
 
 <!-- Primary SEO -->
 <title>How VitaCrypt works · Your whole health in one profile</title>
@@ -29,8 +29,8 @@
 <meta property="og:url" content="https://vitacrypt.xyz/platform.html">
 <meta property="og:title" content="How VitaCrypt works">
 <meta property="og:description" content="How VitaCrypt works: labs, DNA, wearables and local air in one profile, read together and checked in published research. Links are marked Cited or Hypothesis.">
-<meta property="og:image" content="https://vitacrypt.xyz/img/og-preview-v5.jpg">
-<meta property="og:image:secure_url" content="https://vitacrypt.xyz/img/og-preview-v5.jpg">
+<meta property="og:image" content="https://vitacrypt.xyz/img/og-preview-v6.jpg">
+<meta property="og:image:secure_url" content="https://vitacrypt.xyz/img/og-preview-v6.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -43,7 +43,7 @@
 <meta name="twitter:url" content="https://vitacrypt.xyz/platform.html">
 <meta name="twitter:title" content="How VitaCrypt works">
 <meta name="twitter:description" content="How VitaCrypt works: labs, DNA, wearables and local air in one profile, read together and checked in published research. Links are marked Cited or Hypothesis.">
-<meta name="twitter:image" content="https://vitacrypt.xyz/img/og-preview-v5.jpg">
+<meta name="twitter:image" content="https://vitacrypt.xyz/img/og-preview-v6.jpg">
 <meta name="twitter:image:alt" content="VitaCrypt · Your whole health in one profile">
 
 <!-- Schema.org structured data -->
@@ -85,7 +85,7 @@
       "name": "How VitaCrypt works",
       "isPartOf": {"@id": "https://vitacrypt.xyz/#website"},
       "about": {"@id": "https://vitacrypt.xyz/#organization"},
-      "primaryImageOfPage": "https://vitacrypt.xyz/img/og-preview-v5.jpg",
+      "primaryImageOfPage": "https://vitacrypt.xyz/img/og-preview-v6.jpg",
       "description": "How VitaCrypt works: labs, DNA, wearables, air and more in one profile, read together and looked up in published research, with every link marked Cited or Hypothesis.",
       "inLanguage": "en-US"
     }
@@ -106,39 +106,23 @@
 </script>
 
 
-<!-- Fonts and shared styles (dark only, tokens from the app) -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=6">
-<script src="/assets/site.js?v=5" defer></script>
+<!-- Fonts and shared styles (light only, tokens from the app) -->
+<link rel="preload" href="/assets/fonts/commissioner-v24-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=7">
+<script src="/assets/site.js?v=6" defer></script>
 <style>
 .sub{margin-top:28px;font-size:20px}
-.sub .tag{font:500 12px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--dim);border:1px solid var(--line);border-radius:6px;padding:4px 6px;margin-left:6px;vertical-align:2px}
 .pils{grid-template-columns:repeat(2,minmax(0,1fr))}
-@media (min-width:900px){.pils{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.pil{display:grid;gap:8px;text-decoration:none;min-height:44px;height:100%;align-content:start}
-.tile .sq{margin-bottom:10px}
-.tile h3+p{margin-top:6px}
-.rail .st{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:flex-start}
-.rail .st{flex-wrap:nowrap}
+.pil{display:grid;gap:6px;text-decoration:none;height:100%;align-content:start}
+@media (hover:hover){.pil:hover{box-shadow:0 0 0 2px var(--ink)}}
+.pil .sq,.pil .sdots,.pil .sqs{margin-bottom:8px}.pil .sdots{height:44px}.pil .sqs .sq{margin:0}.pil h3,.pil h3+p{margin-top:0!important}
 .rail .st>div{flex:1 1 auto}
-.rail .st h3{font-size:16px}
-.rail .st img{display:none}
-.rail>li{padding:10px 0}
-.rail>li:not(:last-child)::after{top:56px;bottom:-10px}
-.chips{list-style:none;padding:0}
-ul.chips li.chip{min-height:28px}
-.ex{margin-top:20px;display:grid;gap:10px}
 .tile .mono{margin:0}
-.tile.wk{display:grid;gap:8px;align-content:start}
-.pay{display:flex;flex-wrap:wrap;gap:6px}
-.pay span{font-size:12px;border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:var(--dim)}
-.rows.g2{margin-top:12px}
-.tr .rows{margin-top:12px}
-p.cap a,.close .cap a{color:var(--ink)}
-.fails{grid-template-columns:repeat(2,minmax(0,1fr))}@media (min-width:900px){.fails{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.flow3{grid-template-columns:repeat(3,minmax(0,1fr))}.flow3 .tile{padding:12px}.flow3 .sq{width:32px;height:32px}
+.tile.wk{display:grid;gap:10px;align-content:start}
+.wkc{margin-top:4px;gap:6px}
+.c-dna,.c-air{font-weight:700}
+p.cap a,.close .cap a{color:inherit}
+@media (max-width:374px){.pil{padding:16px}}
 </style>
 </head>
 <body>
@@ -159,7 +143,7 @@ p.cap a,.close .cap a{color:var(--ink)}
 </div></section>
 
 <section id="failures"><div class="wrap">
- <p class="kick k-gr">The problem</p><h2>The four failures we replace</h2>
+ <h2>The four failures we replace</h2>
  <ul class="rows r2">
   <li><span class="sdots scat" aria-hidden="true"><i class="lab"></i><i class="dna"></i><i class="gut"></i><i class="body"></i><i class="wear"></i><i class="chk"></i><i class="sur"></i><i class="air"></i></span><div><h3>Fragmentation</h3><p>Each tool holds a piece. The patterns live between them.</p></div></li>
   <li><span class="sq"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><div><h3>Exposed in the clear</h3><p>You rarely see what a health app sends out. VitaCrypt keeps a log of its sends in the app.</p></div></li>
@@ -170,7 +154,7 @@ p.cap a,.close .cap a{color:var(--ink)}
 </div></section>
 
 <section id="how"><div class="wrap">
- <p class="kick k-gr">Process</p><h2>How it works: collect, unify, check, act</h2>
+ <h2>How it works: collect, unify, check, act</h2>
  <ol class="rail">
   <li><div class="st"><div><h3>Collect</h3><p>Upload labs, DNA and a gut report. Air and UV come from your city.</p></div></div></li>
   <li><div class="st"><div><h3>Unify</h3><p>One profile, so a lab, a gene and a habit can be linked.</p></div></div></li>
@@ -181,7 +165,7 @@ p.cap a,.close .cap a{color:var(--ink)}
 </div></section>
 
 <section id="unified"><div class="wrap">
- <p class="kick k-data">Your data</p><h2>Every health signal, fused into one profile</h2>
+ <h2>Every health signal, fused into one profile</h2>
  <p class="lead">Eight kinds of data, mapped into one schema. Encrypted at rest under a per-user key today.</p>
  <h3 class="sub">How each gets in today <span class="tag">In the MVP</span></h3>
  <ul class="srcs">
@@ -213,7 +197,7 @@ p.cap a,.close .cap a{color:var(--ink)}
 </div></section>
 
 <section id="evidence"><div class="wrap">
- <p class="kick k-ev">Evidence</p><h2>Every link is looked up in research, and says how sure it is</h2>
+ <h2>Every link is looked up in research, and says how sure it is</h2>
  <p class="lead">The Lab Agent searches the literature on every run, so a plan can change when a new paper appears. Invented citations are stripped automatically.</p>
  <ul class="nums"><li><b>~40M</b><span>PubMed citations searched live</span></li><li><b>5</b><span>live evidence sources</span></li><li><b>4</b><span>more on the roadmap</span></li><li><b>3</b><span>labels on every link</span></li></ul>
 
@@ -243,7 +227,7 @@ p.cap a,.close .cap a{color:var(--ink)}
 </div></section>
 
 <section id="personalized"><div class="wrap">
- <p class="kick k-data">Genes and place</p><h2>The same biology reads differently depending on your genes and where you live</h2>
+ <h2>The same biology reads differently depending on your genes and where you live</h2>
  <p class="lead">The same air, the same HRV dip, the same lab value gives a different instruction for a different person.</p>
  <h3 class="sub">How a protocol is built</h3>
  <ol class="hflow" style="--n:3">
@@ -259,7 +243,7 @@ p.cap a,.close .cap a{color:var(--ink)}
 </div></section>
 
 <section id="case"><div class="wrap">
- <p class="kick k-data">Case: David</p><h2>25, Los Angeles, breathing on the 97th percentile</h2>
+ <p class="kick">Case: David</p><h2>25, Los Angeles, breathing on the 97th percentile</h2>
  <p class="note"><b>A fictional composite case, values illustrative.</b> The gene and environment method and the citations are real. David is an engineer in Echo Park.</p>
  <ul class="nums"><li><b>25</b><span>Age</span></li><li><b class="c-air">p97</b><span>PM2.5 zone</span></li><li><b class="c-dna">TT</b><span>MTHFR C677T</span></li><li><b class="c-dna">3/4</b><span>APOE</span></li></ul>
 
@@ -276,7 +260,7 @@ p.cap a,.close .cap a{color:var(--ink)}
 </div></section>
 
 <section id="week"><div class="wrap">
- <p class="kick k-data">Case: David's week</p><h2>One person, three combinations, three protocols</h2>
+ <p class="kick">Case: David's week</p><h2>One person, three combinations, three protocols</h2>
  <p class="lead">David, fictional, across three moments of one week. The answer changes when the inputs change.</p>
  <p class="swh">3 days · swipe for the next</p>
  <ul class="grid g3 swipe">
@@ -299,7 +283,7 @@ p.cap a,.close .cap a{color:var(--ink)}
 </div></section>
 
 <section id="encrypted"><div class="wrap">
- <p class="kick k-gr">Privacy</p><h2>Privacy: what is true today</h2>
+ <h2>Privacy: what is true today</h2>
  <p class="lead">Model calls go to Anthropic's Claude today. What is true now, what is still roadmap, and the limit we do not hide.</p>
  <table class="vs stk">
   <thead><tr><th scope="col"></th><th scope="col">Today</th><th scope="col">Roadmap, not yet live</th></tr></thead>

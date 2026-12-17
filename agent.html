@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#0C0C0E">
-<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#E3ECF5">
+<meta name="color-scheme" content="light">
 
 <!-- Primary SEO -->
 <title>Lab Agent · follows up on your blood tests · VitaCrypt</title>
@@ -29,8 +29,8 @@
 <meta property="og:url" content="https://vitacrypt.xyz/agent">
 <meta property="og:title" content="VitaCrypt Lab Agent: your labs, followed up">
 <meta property="og:description" content="Seven fixed steps per lab: read, compare, check the last plan, link to DNA, check the research, plan, set up. No diagnoses or doses. Live demo with synthetic data.">
-<meta property="og:image" content="https://vitacrypt.xyz/img/og-preview-v5.jpg">
-<meta property="og:image:secure_url" content="https://vitacrypt.xyz/img/og-preview-v5.jpg">
+<meta property="og:image" content="https://vitacrypt.xyz/img/og-preview-v6.jpg">
+<meta property="og:image:secure_url" content="https://vitacrypt.xyz/img/og-preview-v6.jpg">
 <meta property="og:image:type" content="image/jpeg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -43,7 +43,7 @@
 <meta name="twitter:url" content="https://vitacrypt.xyz/agent">
 <meta name="twitter:title" content="VitaCrypt Lab Agent: your labs, followed up">
 <meta name="twitter:description" content="Seven fixed steps per lab: read, compare, check the last plan, link to DNA, check the research, plan, set up. No diagnoses or doses. Live demo with synthetic data.">
-<meta name="twitter:image" content="https://vitacrypt.xyz/img/og-preview-v5.jpg">
+<meta name="twitter:image" content="https://vitacrypt.xyz/img/og-preview-v6.jpg">
 <meta name="twitter:image:alt" content="VitaCrypt · Your whole health in one profile">
 
 <!-- Schema.org structured data -->
@@ -58,7 +58,7 @@
       "name": "VitaCrypt Lab Agent",
       "isPartOf": {"@id": "https://vitacrypt.xyz/#website"},
       "about": {"@id": "https://vitacrypt.xyz/#organization"},
-      "primaryImageOfPage": "https://vitacrypt.xyz/img/og-preview-v5.jpg",
+      "primaryImageOfPage": "https://vitacrypt.xyz/img/og-preview-v6.jpg",
       "description": "How the VitaCrypt Lab Agent follows up on blood tests: seven fixed steps per lab, a plan of habits, repeat tests and clinician questions, and a check of the plan at the next lab. Not medical advice.",
       "inLanguage": "en-US"
     },
@@ -89,35 +89,21 @@
   });
 </script>
 
-<!-- Fonts and shared styles (dark only, tokens from the app) -->
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@500&display=swap">
-<link rel="stylesheet" href="/assets/site.css?v=6">
-<script src="/assets/site.js?v=5" defer></script>
+<!-- Fonts and shared styles (light only, tokens from the app) -->
+<link rel="preload" href="/assets/fonts/commissioner-v24-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/site.css?v=7">
+<script src="/assets/site.js?v=6" defer></script>
 <style>
-.hero .tile .rows{margin-top:0}
-.hero .tile .rows li+li{margin-top:4px}
-.hero .ev{margin-right:4px}
-.legend{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:16px;align-items:center}
-.legend span.t{font-size:14px;color:var(--dim)}
-.rail h3 .ic{vertical-align:-4px;margin-right:8px;color:var(--dim)}
+.rail h3 .ic{display:none}
 .rail details{margin-top:4px;border-top:0}
-.rail details>summary{min-height:44px;font-size:14px;color:var(--dim);justify-content:flex-start}
-.rail details>summary::after{margin-left:4px}
-.rail details>div{padding:0 0 8px}
-.ba .sq{margin-bottom:12px}
-.ba p{font-size:14px;color:var(--dim);margin-top:6px}
-.ba p b{display:block;font:500 12px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--missing)}
-.ba p.w{color:var(--ink)}.ba p.w b{color:var(--dim)}
-.tl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 16px;margin-top:20px}
-.tl li{border-top:2px solid var(--line);padding-top:14px;position:relative;font-size:14px;color:var(--dim)}
-.tl li::before{content:"";position:absolute;top:-6px;left:0;width:10px;height:10px;border-radius:50%;background:var(--ink)}
-.tl li b{display:block;color:var(--ink);font-weight:600}
-.vid{max-width:880px;margin-top:20px}
-.never li p{color:var(--ink);font-size:16px}
-.never li p small{display:block;color:var(--dim);font-size:14px;margin-top:2px}
-@media (min-width:900px){.tl{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.tl{display:grid;gap:8px;margin-top:20px;counter-reset:t}
+.tl li{counter-increment:t;display:flex;align-items:center;gap:12px;background:var(--card);border-radius:14px;padding:14px 18px}
+.tl li::before{content:counter(t);font-weight:750;font-size:20px;color:var(--soft)}
+.tl b{font-weight:600}
+.vid{margin-top:12px}
+.hero .wrap+.wrap{margin-top:8px}
+.rows .ev{margin:6px 6px 0 0}
+@media (min-width:600px){.tl{grid-template-columns:repeat(4,minmax(0,1fr))}}
 </style>
 </head>
 <body>
@@ -144,7 +130,7 @@
 </div></section>
 
 <section id="loop"><div class="wrap">
- <p class="kick k-ag">Lab Agent</p><h2>Seven steps every time a new lab arrives</h2>
+ <h2>Seven steps every time a new lab arrives</h2>
  <p class="lead">Fixed in code, same order, after you tap to run. Steps tagged Model use a language model; Fixed steps are plain rules.</p>
  <ol class="rail ag">
   <li><div><h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7zM14 3v4h4M10 12h5M10 16h5"/></svg>Read your lab file<span class="tag">Model</span></h3><p>Markers pulled from your lab PDF.</p></div></li>
@@ -155,14 +141,14 @@
   <li><div><h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14M5 12h14M5 18h9"/></svg>Plan next steps<span class="tag">Model</span></h3><p>Habits, a dated retest, clinician questions.</p></div></li>
   <li><div><h3><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/></svg>Set up your plan<span class="tag">Fixed</span></h3><p>Into the app. Sharing waits for your tap.</p></div></li>
  </ol>
- <div class="strip phone" aria-label="Lab Agent screens from the live demo"><figure><a class="shot" href="/img/app/d-run.jpg"><img src="/img/app/d-run.jpg" alt="Lab Agent result for a new lab: whether the last plan worked, with markers against their ranges" width="750" height="1334" loading="lazy" decoding="async"></a><figcaption>One run</figcaption></figure><figure><a class="shot" href="/img/app/d-plan.jpg"><img src="/img/app/d-plan.jpg" alt="Lab Agent plan: habits marked Cited or Hypothesis and a repeat test" width="750" height="1334" loading="lazy" decoding="async"></a><figcaption>The plan</figcaption></figure><figure><a class="shot" href="/img/app/d-learn.jpg"><img src="/img/app/d-learn.jpg" alt="The next lab checks the previous plan against the habit log" width="750" height="1334" loading="lazy" decoding="async"></a><figcaption>Next lab check</figcaption></figure><figure><a class="shot" href="/img/app/d-doctor.jpg"><img src="/img/app/d-doctor.jpg" alt="Short sheet of questions and values for a clinician" width="750" height="1334" loading="lazy" decoding="async"></a><figcaption>Clinician sheet</figcaption></figure><figure><a class="shot" href="/img/app/d-agent.jpg"><img src="/img/app/d-agent.jpg" alt="Lab Agent tab in the demo: a new lab waiting to be checked" width="750" height="1334" loading="lazy" decoding="async"></a><figcaption>The Lab Agent tab</figcaption></figure></div>
+ <div class="strip phone" aria-label="Lab Agent screens from the live demo"><figure><a class="shot" href="/img/app/a-run.jpg"><img src="/img/app/a-run.jpg" alt="Lab Agent result for a new lab: whether the last plan worked, with markers against their ranges" width="750" height="1334" loading="lazy" decoding="async"></a><figcaption>One run</figcaption></figure><figure><a class="shot" href="/img/app/a-plan.jpg"><img src="/img/app/a-plan.jpg" alt="Lab Agent plan: habits marked Cited or Hypothesis and a repeat test" width="750" height="1334" loading="lazy" decoding="async"></a><figcaption>The plan</figcaption></figure><figure><a class="shot" href="/img/app/a-learn.jpg"><img src="/img/app/a-learn.jpg" alt="The next lab checks the previous plan against the habit log" width="750" height="1334" loading="lazy" decoding="async"></a><figcaption>Next lab check</figcaption></figure><figure><a class="shot" href="/img/app/a-doctor.jpg"><img src="/img/app/a-doctor.jpg" alt="Short sheet of questions and values for a clinician" width="750" height="1334" loading="lazy" decoding="async"></a><figcaption>Clinician sheet</figcaption></figure><figure><a class="shot" href="/img/app/a-agent.jpg"><img src="/img/app/a-agent.jpg" alt="Lab Agent tab in the demo: a new lab waiting to be checked" width="750" height="1334" loading="lazy" decoding="async"></a><figcaption>The Lab Agent tab</figcaption></figure></div>
  <details><summary>Each step in full</summary><div><p><b>1. Read your lab file.</b> Pulls the text out of the PDF your lab sent and picks out the markers it knows, such as vitamin D, LDL cholesterol or homocysteine.</p><p><b>2. Compare with your last lab.</b> Checks each marker against its reference range and against your previous result: in range or not, up or down.</p><p><b>3. Check your last plan.</b> Did the markers you worked on move, and did you keep the habits? Each habit is kept, swapped or retired based on that.</p><p><b>4. Link changes to your DNA.</b> Looks for gene variants you carry that research relates to the changed markers. A link means "related", never "caused".</p><p><b>5. Check the research.</b> Searches PubMed and Europe PMC, and a model checks each paper against each claim. A habit is marked "Cited" only when the papers support it; otherwise it stays a Hypothesis.</p><p><b>6. Plan next steps.</b> Small daily habits, a repeat test with a date, and questions for your clinician. Fixed rules route each item: Cited, Hypothesis or Ask your clinician.</p><p><b>7. Set up your plan.</b> Puts the habits, the retest date and a short sheet for your clinician into the app. Anything that leaves the app, such as a calendar or Telegram reminder, a clinician link or a lab order (US sandbox), waits for your tap and shows what it will share.</p></div></details>
  
  <p class="cap">Screens from the live demo. Alex is fictional and the data is synthetic. <a href="https://app.vitacrypt.xyz/demo?start=agent">Try the live demo</a>.</p>
 </div></section>
 
 <section id="difference"><div class="wrap">
- <p class="kick k-ag">Lab Agent</p><h2>One app. The agent is the part that follows up.</h2>
+ <h2>One app. The agent is the part that follows up.</h2>
  <p class="lead">A tab of the VitaCrypt app. Its plan shows on Today, Habits and Trends.</p>
  <table class="vs ag">
   <thead><tr><th scope="col"></th><th scope="col">Without the agent</th><th scope="col" class="agc">With the Lab Agent</th></tr></thead>
@@ -177,7 +163,7 @@
 </div></section>
 
 <section id="never"><div class="wrap">
- <p class="kick k-gr">Limits</p><h2>Reference, not prescription</h2>
+ <h2>Reference, not prescription</h2>
  <ul class="rows never">
   <li><span class="sq"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span><div><h3>Never diagnoses</h3><p>Or says what a result "means".</p></div></li>
   <li><span class="sq"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></span><div><h3>Never sets a dose</h3><p>Or changes a medicine.</p></div></li>
@@ -189,7 +175,7 @@
 </div></section>
 
 <section id="privacy"><div class="wrap">
- <p class="kick k-gr">Privacy</p><h2>What happens to your data, honestly</h2>
+ <h2>What happens to your data, honestly</h2>
  <ul class="rows">
   <li><span class="sq"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v11l-3.500 5a1.500 1.500 0 0 0 1.300 2.300h8.400a1.500 1.500 0 0 0 1.300-2.300L14 14V3"/></svg></span><div><h3>The demo is synthetic</h3><p>Fictional person, deleted after 7 days.</p></div></li>
   <li><span class="sq"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h12M12 6l6 6-6 6"/></svg></span><div><h3>The seven steps send coded facts only</h3><p>To Anthropic's Claude, such as "vitamin D, low, steady". No name or exact values.</p></div></li>
@@ -210,7 +196,7 @@
 </div></section>
 
 <section id="demo"><div class="wrap">
- <p class="kick k-ag">Demo</p><h2>See it run in under three minutes</h2>
+ <h2>See it run in under three minutes</h2>
  <p class="lead">Follow Alex, a fictional person.</p>
  <ol class="tl">
   <li><b>New lab</b></li>
