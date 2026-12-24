@@ -21,7 +21,7 @@ Static HTML with one stylesheet (`assets/site.css`) and one script (`assets/site
 
 ## Blog
 
-Each article is one Markdown file in `blog-src/`. One command (Python 3.8+, no packages) writes `blog.html`, `blog/<slug>.html` and the blog parts of `sitemap.xml` and `llms.txt`. Never edit those by hand.
+Each article is one Markdown file in `blog-src/`. One command (Python 3.8+, no packages) writes `blog.html`, `blog/<slug>.html` and the blog parts of `sitemap.xml` and `llms.txt`. Never edit those by hand. The "Subscribe by email" link on `/blog` and under every article comes from `SUBSCRIBE` in `build.py`.
 
 To add an article:
 
