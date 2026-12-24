@@ -32,5 +32,5 @@
  .post{padding-top:24px;padding-bottom:64px}
  .post h1{font-size:40px;line-height:1.08}
  .prose{font-size:18px}
- .prose h2{font-size:28px}
+ .prose figure a{width:fit-content}.prose figure img{width:auto;max-height:640px}
 }

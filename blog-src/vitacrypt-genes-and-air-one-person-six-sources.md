@@ -2,7 +2,7 @@
 title: Your Blood Test, Your Genes, Your Air: Read Together
 date: 2026-11-06
 description: A fictional person in New Delhi: an inflammation marker that rose but stayed under the usual cut-off, two gene variants studied with inflammation, and eight weeks of smog. What VitaCrypt shows when it reads them together, why the card says Hypothesis, and how a daily habit changes with the air.
-cover: /img/blog/vitacrypt-genes-and-air/cover.png
+cover: /img/blog/vitacrypt-genes-and-air/cover-atlas.png
 original: https://paulburg.com/blog/vitacrypt-genes-and-air-one-person-six-sources
 note: Written in autumn 2026. Some details have changed since: see [Your data](/data) for what the app sends today, and [apply for the beta here](/beta).
 ---
@@ -14,6 +14,10 @@ note: Written in autumn 2026. Some details have changed since: see [Your data](/
 Alex's first two blood tests both measured hs-CRP, a marker of low-grade inflammation in the blood. It went from 1.6 to 2.1 mg/L. Both values are under 3, the upper cut-off the American Heart Association uses for this test, so each report on its own looks unremarkable. It is the kind of result that gets filed away, with nothing on the page to say whether the change means anything.
 
 The page also leaves out the city. VitaCrypt's demo can place Alex in several cities, and this piece follows Alex in New Delhi. In the eight weeks before the second test, fine particles in the air there, PM2.5, averaged 125 micrograms per cubic metre. The World Health Organization's guideline for a single day is 15. All 56 days were above it, and the worst reached 230.8. On the day of the test the US air quality index stood at 191, in the band officially called "Unhealthy".
+
+![Air quality in New Delhi in the demo: US AQI 191, Unhealthy](/img/blog/vitacrypt-genes-and-air/air-new-delhi.webp)
+
+*From the demo: Alex's air in New Delhi, real archive values moved to Alex's dates.*
 
 Then there is the DNA file from a consumer genetic test. It carries variants in two genes, IL6 and TNF, that researchers study in connection with inflammation.
 
@@ -35,10 +39,6 @@ The card as a whole says Hypothesis, with the line "Combination is our hypothesi
 
 The card leaves open whether the air raised Alex's CRP. Three things turned up together, research supports each part, and the whole is worth raising with a doctor at the next appointment.
 
-![An insight that joins air, blood and DNA](/img/blog/vitacrypt-genes-and-air/insight.webp)
-
-*From the demo: three sources on one card, labelled Hypothesis because the combination has never been tested as a whole.*
-
 ### What changes in the day
 
 Habits are the part Alex actually does, and the app checks them against today's air.
@@ -47,7 +47,7 @@ Right after the move to New Delhi, Alex's plan includes "Get 15 minutes of outdo
 
 Later in the demo the same thing happens with a walk. The guided tour adds two new tests, and in the second one hs-CRP is 3.4, above the cut-off. The Lab Agent, VitaCrypt's assistant that reads a new test and drafts a plan (the [first piece in this series](https://paulburg.com/blog/vitacrypt-lab-agent-checks-its-own-plan) is about it), adds "Take a 10-minute walk after dinner". In New Delhi it reads: "AQI 191, PM2.5 118 ug/m3 today: do it indoors (stairs, treadmill or a home routine) and keep windows closed." When the air clears, the usual wording comes back. Similar notes appear for high pollen, strong sun and very hot days.
 
-![A habit adjusted for today's air](/img/blog/vitacrypt-genes-and-air/habit-air.webp)
+![A habit adjusted for today's air](/img/blog/vitacrypt-genes-and-air/habit-air-atlas.webp)
 
 *The after-dinner walk on an AQI 191 day, later in the guided tour.*
 

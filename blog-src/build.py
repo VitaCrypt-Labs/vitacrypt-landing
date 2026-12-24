@@ -194,7 +194,7 @@ def page(shell, *, title, desc, url, canonical, image, size, og_type, ld, main, 
 <meta name="twitter:site" content="@vita_crypt">
 
 {shell["head"]}
-<link rel="stylesheet" href="/assets/blog.css?v=1">
+<link rel="stylesheet" href="/assets/blog.css?v=2">
 <script type="application/ld+json">
 {data}
 </script>
