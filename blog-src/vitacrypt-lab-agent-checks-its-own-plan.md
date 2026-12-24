@@ -2,7 +2,7 @@
 title: A Health Agent That Checks Its Own Plan
 date: 2026-10-29
 description: The first piece about VitaCrypt: a Lab Agent that runs seven fixed steps on every blood test, searches the research in the open, lets a model judge papers but not decide, and grades its own plan when the next lab arrives.
-cover: /img/blog/vitacrypt-lab-agent/cover.jpg
+cover: /img/blog/vitacrypt-lab-agent/cover-atlas.png
 original: https://paulburg.com/blog/vitacrypt-lab-agent-checks-its-own-plan
 note: Written in autumn 2026. Some details have changed since: see [Your data](/data) for what the app sends today, and [apply for the beta here](/beta).
 ---
@@ -39,7 +39,7 @@ Many agents let a language model choose the next tool. Here the order is set in 
 
 Before the first run, the agent shows its seven steps and a short table of what leaves VitaCrypt: gene and marker names go to the research databases, coded facts such as "LDL: high, rising" go to the language model, and the person's name, email, file and exact values go nowhere. The person ticks a box and taps "Check this lab".
 
-![The agent's steps during a run](/img/blog/vitacrypt-lab-agent/run-steps.webp)
+![The agent's steps during a run](/img/blog/vitacrypt-lab-agent/run-steps-atlas.webp)
 
 *A run in the demo: each step reports what it found.*
 
@@ -61,7 +61,7 @@ An output guard checks every sentence the model writes. A sentence that reads as
 
 Supplements appear only as official reference values for adults, with their source, the NIH Office of Dietary Supplements, and never as a dose chosen for the person. In the app this section is called "Reference, not prescription".
 
-![A plan with Cited and Hypothesis labels](/img/blog/vitacrypt-lab-agent/plan.webp)
+![A plan with Cited and Hypothesis labels](/img/blog/vitacrypt-lab-agent/plan-atlas.webp)
 
 *The plan after a run: each item carries its label.*
 
@@ -88,7 +88,7 @@ The full rule has four outcomes: back in range, retire the habit; moved toward r
 
 "Moved" describes the marker. Whether the habit caused it stays a hypothesis: vitamin D can rise in September for reasons that have nothing to do with a daylight habit. The monthly report says it in words: whether the habit caused the change is our hypothesis. A single person's labs are no trial. The agent keeps a plan, keeps the log, and puts both next to the next result, which is more than a person usually manages with three PDFs in an email folder.
 
-![Did the last plan work](/img/blog/vitacrypt-lab-agent/learn.webp)
+![Did the last plan work](/img/blog/vitacrypt-lab-agent/learn-atlas.webp)
 
 *The September lab against the July plan and the habit log.*
 
