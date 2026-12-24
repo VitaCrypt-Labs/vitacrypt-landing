@@ -38,7 +38,7 @@
 <link rel="preload" href="/assets/fonts/commissioner-v24-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="/assets/site.css?v=7">
 <script src="/assets/site.js?v=6" defer></script>
-<link rel="stylesheet" href="/assets/blog.css?v=2">
+<link rel="stylesheet" href="/assets/blog.css?v=3">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -90,7 +90,7 @@
 <h2 id="a-number-that-looks-fine">A number that looks fine</h2>
 <p>Alex's first two blood tests both measured hs-CRP, a marker of low-grade inflammation in the blood. It went from 1.6 to 2.1 mg/L. Both values are under 3, the upper cut-off the American Heart Association uses for this test, so each report on its own looks unremarkable. It is the kind of result that gets filed away, with nothing on the page to say whether the change means anything.</p>
 <p>The page also leaves out the city. VitaCrypt's demo can place Alex in several cities, and this piece follows Alex in New Delhi. In the eight weeks before the second test, fine particles in the air there, PM2.5, averaged 125 micrograms per cubic metre. The World Health Organization's guideline for a single day is 15. All 56 days were above it, and the worst reached 230.8. On the day of the test the US air quality index stood at 191, in the band officially called "Unhealthy".</p>
-<figure><a href="/img/blog/vitacrypt-genes-and-air/air-new-delhi.webp"><img src="/img/blog/vitacrypt-genes-and-air/air-new-delhi.webp" alt="Air quality in New Delhi in the demo: US AQI 191, Unhealthy" width="1200" height="1376" loading="lazy" decoding="async"></a><figcaption>From the demo: Alex's air in New Delhi, real archive values moved to Alex's dates.</figcaption></figure>
+<figure class="tall"><a href="/img/blog/vitacrypt-genes-and-air/air-new-delhi.webp"><img src="/img/blog/vitacrypt-genes-and-air/air-new-delhi.webp" alt="Air quality in New Delhi in the demo: US AQI 191, Unhealthy" width="1200" height="1376" loading="lazy" decoding="async"></a><figcaption>From the demo: Alex's air in New Delhi, real archive values moved to Alex's dates.</figcaption></figure>
 <p>Then there is the DNA file from a consumer genetic test. It carries variants in two genes, IL6 and TNF, that researchers study in connection with inflammation.</p>
 <p>Alex is a fictional person. The blood tests, the DNA and the habits in the demo are synthetic. The air is real: daily values from the Open-Meteo archive, recorded in New Delhi between 18 November 2025 and 12 January 2026 and moved onto Alex's dates.</p>
 <h2 id="where-each-fact-lives">Where each fact lives</h2>
@@ -105,7 +105,7 @@
 <p>Habits are the part Alex actually does, and the app checks them against today's air.</p>
 <p>Right after the move to New Delhi, Alex's plan includes "Get 15 minutes of outdoor daylight before noon", there for vitamin D. On a day with an air quality index of 191, the app rewrites it for that day only: sit by a bright window instead, with the windows closed.</p>
 <p>Later in the demo the same thing happens with a walk. The guided tour adds two new tests, and in the second one hs-CRP is 3.4, above the cut-off. The Lab Agent, VitaCrypt's assistant that reads a new test and drafts a plan (the <a href="https://paulburg.com/blog/vitacrypt-lab-agent-checks-its-own-plan">first piece in this series</a> is about it), adds "Take a 10-minute walk after dinner". In New Delhi it reads: "AQI 191, PM2.5 118 ug/m3 today: do it indoors (stairs, treadmill or a home routine) and keep windows closed." When the air clears, the usual wording comes back. Similar notes appear for high pollen, strong sun and very hot days.</p>
-<figure><a href="/img/blog/vitacrypt-genes-and-air/habit-air-atlas.webp"><img src="/img/blog/vitacrypt-genes-and-air/habit-air-atlas.webp" alt="A habit adjusted for today&#x27;s air" width="1200" height="1454" loading="lazy" decoding="async"></a><figcaption>The after-dinner walk on an AQI 191 day, later in the guided tour.</figcaption></figure>
+<figure class="tall"><a href="/img/blog/vitacrypt-genes-and-air/habit-air-atlas.webp"><img src="/img/blog/vitacrypt-genes-and-air/habit-air-atlas.webp" alt="A habit adjusted for today&#x27;s air" width="1200" height="1454" loading="lazy" decoding="async"></a><figcaption>The after-dinner walk on an AQI 191 day, later in the guided tour.</figcaption></figure>
 <p>Clean air needs the reverse check, because looking for connections will turn up some there too. So VitaCrypt first checks Alex's own numbers, takes into account whether the air was actually bad, and removes any reason that blames clean air.</p>
 <h2 id="the-same-person-in-helsinki">The same person in Helsinki</h2>
 <p>The demo can also move Alex to Berlin, Da Nang or Helsinki, each with its own real archived air, or back to Los Angeles, where Alex starts. The genes and blood tests stay exactly the same.</p>

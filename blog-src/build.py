@@ -109,9 +109,10 @@ def body_html(md, where):
             alt, src = m.groups()
             w, h = image_size(src, where)
             cap = ""
+            tall = ' class="tall"' if h > w else ""
             if i < len(blocks) and (c := re.fullmatch(r"\*([^*]+)\*", blocks[i])):
                 cap, i = f"<figcaption>{inline(c.group(1), where)}</figcaption>", i + 1
-            out.append(f'<figure><a href="{esc(src)}"><img src="{esc(src)}" alt="{esc(alt)}" width="{w}" height="{h}" loading="lazy" decoding="async"></a>{cap}</figure>')
+            out.append(f'<figure{tall}><a href="{esc(src)}"><img src="{esc(src)}" alt="{esc(alt)}" width="{w}" height="{h}" loading="lazy" decoding="async"></a>{cap}</figure>')
         elif m := re.fullmatch(r"@video (\S+)\.mp4", b):
             src = m.group(1)
             poster = src.replace("-demo-", "-poster-") + ".jpg"
@@ -194,7 +195,7 @@ def page(shell, *, title, desc, url, canonical, image, size, og_type, ld, main, 
 <meta name="twitter:site" content="@vita_crypt">
 
 {shell["head"]}
-<link rel="stylesheet" href="/assets/blog.css?v=2">
+<link rel="stylesheet" href="/assets/blog.css?v=3">
 <script type="application/ld+json">
 {data}
 </script>
