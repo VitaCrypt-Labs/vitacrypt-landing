@@ -49,7 +49,7 @@ To add an article:
    *Caption: an italic line right after the picture.*
    ```
 
-   `original`, `note` and `updated` are optional; leave the line out when not needed. Without `original` the article belongs to this site and its canonical points to itself. With `original` the page says where it was first published and the canonical points there.
+   `original`, `note` and `updated` are optional; leave the line out when not needed. Without `original` the article belongs to this site and its canonical points to itself. With `original` the page says where it was first published and the canonical points there; add `canonical: self` when this site is the main version.
 3. Run `python3 blog-src/build.py`. It stops with a message if a field, a picture or a kind of formatting is wrong. Supported: headings, paragraphs, pictures, lists that start with `- ` or `1. `, quotes (`> `), and `@video /media/<file>-demo-<name>.mp4` with its `.en.vtt` and `-poster-` files. No tables and no raw HTML.
 4. Commit the source together with the generated files, deploy a preview, check it on a phone and a desktop width, merge, deploy production.
 

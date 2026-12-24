@@ -17,7 +17,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://vitacrypt.xyz"
 SUBSCRIBE = '<a class="sub" href="https://vitacrypt.substack.com">Subscribe by email</a>'
 REQUIRED = ("title", "date", "description", "cover")
-OPTIONAL = ("original", "note", "updated")
+OPTIONAL = ("original", "canonical", "note", "updated")
 esc = html.escape
 
 
@@ -154,7 +154,9 @@ def read(path):
     a["updated"] = date.fromisoformat(a["updated"]) if a.get("updated") else a["date"]
     a["slug"] = path.stem
     a["url"] = f"{SITE}/blog/{path.stem}"
-    a["canonical"] = a.get("original") or a["url"]
+    if "canonical" in a and (a["canonical"] != "self" or not a.get("original")):
+        stop(f"{where}: canonical can only be self, next to original")
+    a["canonical"] = a["url"] if a.get("canonical") else a.get("original") or a["url"]
     a["cover_size"] = image_size(a["cover"], where)
     a["lead"], a["body"] = body_html(m.group(2), where)
     a["where"] = where
