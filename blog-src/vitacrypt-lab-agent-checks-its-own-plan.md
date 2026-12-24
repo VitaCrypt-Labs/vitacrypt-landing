@@ -4,6 +4,7 @@ date: 2026-10-29
 description: The first piece about VitaCrypt: a Lab Agent that runs seven fixed steps on every blood test, searches the research in the open, lets a model judge papers but not decide, and grades its own plan when the next lab arrives.
 cover: /img/blog/vitacrypt-lab-agent/cover.jpg
 original: https://paulburg.com/blog/vitacrypt-lab-agent-checks-its-own-plan
+note: Written in autumn 2026. Some details have changed since: see [Your data](/data) for what the app sends today, and [apply for the beta here](/beta).
 ---
 
 ## The first piece about VitaCrypt: seven fixed steps per blood test, research searched in the open, and a plan that gets graded when the next lab arrives
