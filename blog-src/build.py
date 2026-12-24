@@ -15,6 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = "https://vitacrypt.xyz"
+SUBSCRIBE = '<a class="sub" href="https://vitacrypt.substack.com">Subscribe by email</a>'
 REQUIRED = ("title", "date", "description", "cover")
 OPTIONAL = ("original", "note", "updated")
 esc = html.escape
@@ -195,7 +196,7 @@ def page(shell, *, title, desc, url, canonical, image, size, og_type, ld, main, 
 <meta name="twitter:site" content="@vita_crypt">
 
 {shell["head"]}
-<link rel="stylesheet" href="/assets/blog.css?v=3">
+<link rel="stylesheet" href="/assets/blog.css?v=4">
 <script type="application/ld+json">
 {data}
 </script>
@@ -227,6 +228,7 @@ def article_page(shell, a):
 <div class="prose">
 {a["body"]}
 </div>
+{SUBSCRIBE}
 </article>"""
     ld = {
         "@context": "https://schema.org",
@@ -257,7 +259,7 @@ def list_page(shell, posts):
         f' <li class="tile"><a href="/blog/{a["slug"]}"><img src="{esc(a["cover"])}" alt="" width="{a["cover_size"][0]}" height="{a["cover_size"][1]}"{" loading=" + chr(34) + "lazy" + chr(34) if i > 1 else ""} decoding="async">'
         f'<div><h2>{esc(a["title"], quote=False)}</h2><p class="by">Paul Burg {day(a["date"])}</p></div></a></li>'
         for i, a in enumerate(posts))
-    main = f'<section class="hero"><div class="wrap">\n <h1>Blog</h1>\n <ul class="posts">\n{cards}\n </ul>\n</div></section>'
+    main = f'<section class="hero"><div class="wrap">\n <h1>Blog</h1>\n {SUBSCRIBE}\n <ul class="posts">\n{cards}\n </ul>\n</div></section>'
     desc = ""
     for a in posts:  # the description is made of article titles, no copy of its own
         if len(desc) + len(a["title"]) > 150:
