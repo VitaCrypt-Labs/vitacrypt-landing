@@ -55,4 +55,26 @@
       <image:title>VitaCrypt for Investors</image:title>
     </image:image>
   </url>
+  <!-- blog:start -->
+  <url>
+    <loc>https://vitacrypt.xyz/blog</loc>
+    <lastmod>2026-11-06</lastmod>
+  </url>
+  <url>
+    <loc>https://vitacrypt.xyz/blog/vitacrypt-genes-and-air-one-person-six-sources</loc>
+    <lastmod>2026-11-06</lastmod>
+    <image:image>
+      <image:loc>https://vitacrypt.xyz/img/blog/vitacrypt-genes-and-air/cover.png</image:loc>
+      <image:title>Your Blood Test, Your Genes, Your Air: Read Together</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://vitacrypt.xyz/blog/vitacrypt-lab-agent-checks-its-own-plan</loc>
+    <lastmod>2026-10-29</lastmod>
+    <image:image>
+      <image:loc>https://vitacrypt.xyz/img/blog/vitacrypt-lab-agent/cover.jpg</image:loc>
+      <image:title>A Health Agent That Checks Its Own Plan</image:title>
+    </image:image>
+  </url>
+  <!-- blog:end -->
 </urlset>

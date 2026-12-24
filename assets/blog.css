@@ -1,0 +1,36 @@
+/* Blog only: the list and the reading column. Tokens and shared parts come from site.css. */
+.posts{display:grid;gap:16px;margin-top:24px}
+.posts .tile{padding:0;overflow:hidden}
+.posts a{display:block;height:100%;text-decoration:none;border-radius:var(--r)}
+.posts a:focus-visible{outline-offset:-3px}
+.posts img{width:100%;aspect-ratio:1200/630;object-fit:cover}
+.posts a>div{padding:16px 20px 20px}
+.posts h2{font-size:20px;line-height:1.25}
+.by{display:flex;flex-wrap:wrap;gap:0 16px;font-size:14px;color:var(--soft);margin-top:8px}
+.post{max-width:744px;padding-top:12px;padding-bottom:48px}
+.post h1{font-size:32px;line-height:1.12;margin-top:4px}
+.post .by{align-items:center;margin-top:12px}
+.post .by a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;color:var(--ink);text-underline-offset:4px}
+.post .by+.small{margin-top:0}
+.prose{margin-top:24px;padding-top:24px;border-top:1px solid var(--line);font-size:16px;line-height:1.6;overflow-wrap:break-word}
+.prose>*+*{margin-top:16px}
+.prose h2{font-size:28px;margin-top:40px}.prose h3{font-size:20px;margin-top:32px}
+.prose>h2:first-child{margin-top:0}
+.prose h2+*,.prose h3+*{margin-top:12px}
+.prose a{text-underline-offset:3px}
+.prose ol,.prose ul{padding-left:24px}.prose ol{list-style:decimal}.prose ul{list-style:disc}
+.prose li+li{margin-top:8px}
+.prose figure,.prose video{margin-top:28px}
+.prose figure+*,.prose video+*{margin-top:28px}
+.prose figure a{display:block;border-radius:var(--r)}
+.prose figure img{width:100%;border-radius:var(--r)}
+.prose code{font-size:14px;background:var(--pale);border-radius:8px;padding:2px 6px}
+.prose blockquote{margin:0;padding-left:20px;border-left:3px solid var(--ink)}
+@media (min-width:900px){
+ .posts{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:32px}
+ .posts a>div{padding:20px 24px 24px}.posts h2{font-size:28px;line-height:1.14}
+ .post{padding-top:24px;padding-bottom:64px}
+ .post h1{font-size:40px;line-height:1.08}
+ .prose{font-size:18px}
+ .prose h2{font-size:28px}
+}
