@@ -46,7 +46,7 @@ Habits are the part Alex actually does, and the app checks them against today's 
 
 Right after the move to New Delhi, Alex's plan includes "Get 15 minutes of outdoor daylight before noon", there for vitamin D. On a day with an air quality index of 191, the app rewrites it for that day only: sit by a bright window instead, with the windows closed.
 
-Later in the demo the same thing happens with a walk. The guided tour adds two new tests, and in the second one hs-CRP is 3.4, above the cut-off. The Lab Agent, VitaCrypt's assistant that reads a new test and drafts a plan (the [first piece in this series](https://paulburg.com/blog/vitacrypt-lab-agent-checks-its-own-plan) is about it), adds "Take a 10-minute walk after dinner". In New Delhi it reads: "AQI 191, PM2.5 118 ug/m3 today: do it indoors (stairs, treadmill or a home routine) and keep windows closed." When the air clears, the usual wording comes back. Similar notes appear for high pollen, strong sun and very hot days.
+Later in the demo the same thing happens with a walk. The guided tour adds two new tests, and in the second one hs-CRP is 3.4, above the cut-off. The Lab Agent, VitaCrypt's assistant that reads a new test and drafts a plan (the [first piece in this series](https://vitacrypt.xyz/blog/vitacrypt-lab-agent-checks-its-own-plan) is about it), adds "Take a 10-minute walk after dinner". In New Delhi it reads: "AQI 191, PM2.5 118 ug/m3 today: do it indoors (stairs, treadmill or a home routine) and keep windows closed." When the air clears, the usual wording comes back. Similar notes appear for high pollen, strong sun and very hot days.
 
 ![A habit adjusted for today's air](/img/blog/vitacrypt-genes-and-air/habit-air-atlas.webp)
 
