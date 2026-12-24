@@ -4,6 +4,7 @@ date: 2026-11-06
 description: A fictional person in New Delhi: an inflammation marker that rose but stayed under the usual cut-off, two gene variants studied with inflammation, and eight weeks of smog. What VitaCrypt shows when it reads them together, why the card says Hypothesis, and how a daily habit changes with the air.
 cover: /img/blog/vitacrypt-genes-and-air/cover.png
 original: https://paulburg.com/blog/vitacrypt-genes-and-air-one-person-six-sources
+note: Written in autumn 2026. Some details have changed since: see [Your data](/data) for what the app sends today, and [apply for the beta here](/beta).
 ---
 
 ## A rising inflammation marker, two gene variants and eight weeks of smog in New Delhi, and what VitaCrypt shows when it reads them together
