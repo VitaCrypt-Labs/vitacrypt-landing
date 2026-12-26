@@ -146,6 +146,8 @@ def read(path):
         a[key] = value.strip()
     if missing := [k for k in REQUIRED if not a.get(k)]:
         stop(f"{where}: missing {', '.join(missing)}")
+    if len(a["description"]) > 160:
+        stop(f"{where}: description is {len(a['description'])} characters, search shows up to 160")
     if not re.fullmatch(r"[a-z0-9-]+", path.stem):
         stop(f"{where}: the file name becomes the address, use a-z, 0-9 and hyphens")
     if a.get("original") and not a["original"].startswith("https://"):

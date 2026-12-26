@@ -1,7 +1,7 @@
 ---
 title: A Health Agent That Checks Its Own Plan
 date: 2026-10-29
-description: The first piece about VitaCrypt: a Lab Agent that runs seven fixed steps on every blood test, searches the research in the open, lets a model judge papers but not decide, and grades its own plan when the next lab arrives.
+description: How VitaCrypt's Lab Agent works: seven fixed steps on every blood test, a research search in the open, and a check of its own plan when the next lab arrives.
 cover: /img/blog/vitacrypt-lab-agent/cover-atlas.png
 original: https://paulburg.com/blog/vitacrypt-lab-agent-checks-its-own-plan
 canonical: self

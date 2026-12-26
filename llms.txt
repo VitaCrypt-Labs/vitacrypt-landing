@@ -13,6 +13,6 @@ Early-stage MVP, pre-revenue, self-funded, solo founder. Where it stands: founde
 
 ## Blog
 <!-- blog:start -->
-- [Your Blood Test, Your Genes, Your Air: Read Together](https://vitacrypt.xyz/blog/vitacrypt-genes-and-air-one-person-six-sources): A fictional person in New Delhi: an inflammation marker that rose but stayed under the usual cut-off, two gene variants studied with inflammation, and eight weeks of smog. What VitaCrypt shows when it reads them together, why the card says Hypothesis, and how a daily habit changes with the air. (2026-11-06)
-- [A Health Agent That Checks Its Own Plan](https://vitacrypt.xyz/blog/vitacrypt-lab-agent-checks-its-own-plan): The first piece about VitaCrypt: a Lab Agent that runs seven fixed steps on every blood test, searches the research in the open, lets a model judge papers but not decide, and grades its own plan when the next lab arrives. (2026-10-29)
+- [Your Blood Test, Your Genes, Your Air: Read Together](https://vitacrypt.xyz/blog/vitacrypt-genes-and-air-one-person-six-sources): A fictional person in New Delhi: a rising inflammation marker, two gene variants and eight weeks of smog, and what VitaCrypt shows when it reads them together. (2026-11-06)
+- [A Health Agent That Checks Its Own Plan](https://vitacrypt.xyz/blog/vitacrypt-lab-agent-checks-its-own-plan): How VitaCrypt's Lab Agent works: seven fixed steps on every blood test, a research search in the open, and a check of its own plan when the next lab arrives. (2026-10-29)
 <!-- blog:end -->

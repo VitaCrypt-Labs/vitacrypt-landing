@@ -1,7 +1,7 @@
 ---
 title: Your Blood Test, Your Genes, Your Air: Read Together
 date: 2026-11-06
-description: A fictional person in New Delhi: an inflammation marker that rose but stayed under the usual cut-off, two gene variants studied with inflammation, and eight weeks of smog. What VitaCrypt shows when it reads them together, why the card says Hypothesis, and how a daily habit changes with the air.
+description: A fictional person in New Delhi: a rising inflammation marker, two gene variants and eight weeks of smog, and what VitaCrypt shows when it reads them together.
 cover: /img/blog/vitacrypt-genes-and-air/cover-atlas.png
 original: https://paulburg.com/blog/vitacrypt-genes-and-air-one-person-six-sources
 canonical: self
