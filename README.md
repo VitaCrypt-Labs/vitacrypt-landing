@@ -32,7 +32,7 @@ To add an article:
    ---
    title: Title of the article
    date: 2027-01-31
-   description: One or two sentences for search and link previews.
+   description: One or two sentences for search and link previews, up to 160 characters.
    cover: /img/blog/<name>/cover.png
    original: https://example.com/article
    note: A remark shown above the text.
