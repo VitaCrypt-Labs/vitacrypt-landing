@@ -2,7 +2,7 @@
 
 This policy covers the app at app.vitacrypt.xyz and the website vitacrypt.xyz.
 
-Last updated: [[publication date]]
+Last updated: [[date]]
 
 ## 1. In short
 
@@ -10,7 +10,7 @@ You add health data. We store it encrypted on our server and use it to write ins
 
 ## 2. Who is responsible
 
-VitaCrypt is run by [[full legal name]], an individual based in [[country]] ("we"). [[full legal name]] decides how your data is used and is the person responsible for privacy here. Write to [privacy@vitacrypt.xyz](mailto:privacy@vitacrypt.xyz).
+VitaCrypt is run by [[seller]], an individual based in [[country]] ("we"). [[seller]] decides how your data is used and is the person responsible for privacy here. Write to [privacy@vitacrypt.xyz](mailto:privacy@vitacrypt.xyz).
 
 ## 3. What we collect
 

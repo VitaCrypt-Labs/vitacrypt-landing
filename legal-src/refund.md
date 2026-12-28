@@ -1,8 +1,8 @@
 # Refund policy
 
-This policy covers VitaCrypt subscriptions. VitaCrypt is run by [[full legal name]], an individual based in [[country]]. Payments and refunds go through our reseller, Paddle.com.
+This policy covers VitaCrypt subscriptions. VitaCrypt is run by [[seller]], an individual based in [[country]]. Payments and refunds go through our reseller, Paddle.com.
 
-Last updated: [[publication date]]
+Last updated: [[date]]
 
 ## First payment: 14 days
 

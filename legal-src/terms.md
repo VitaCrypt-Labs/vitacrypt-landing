@@ -2,11 +2,11 @@
 
 These terms are the agreement between you and VitaCrypt when you use vitacrypt.xyz and app.vitacrypt.xyz.
 
-Last updated: [[publication date]]
+Last updated: [[date]]
 
 ## 1. Who runs VitaCrypt
 
-VitaCrypt is run by [[full legal name]], an individual based in [[country]] ("we", "us"). There is no company behind it. You can reach us at [support@vitacrypt.xyz](mailto:support@vitacrypt.xyz).
+VitaCrypt is run by [[seller]], an individual based in [[country]] ("we", "us"). There is no company behind it. You can reach us at [support@vitacrypt.xyz](mailto:support@vitacrypt.xyz).
 
 The [Privacy Policy](/privacy) describes how we handle your data, and the [Refund Policy](/refund) how you get your money back.
 
@@ -104,7 +104,7 @@ If we change these terms in a way that matters to you, we tell you by email or i
 
 ## 18. Contact
 
-[[full legal name]], VitaCrypt
+[[seller]], VitaCrypt
 
 - Questions about the service or a payment: [support@vitacrypt.xyz](mailto:support@vitacrypt.xyz)
 - Questions about your data: [privacy@vitacrypt.xyz](mailto:privacy@vitacrypt.xyz)
