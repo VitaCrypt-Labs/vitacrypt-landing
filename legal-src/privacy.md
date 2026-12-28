@@ -14,7 +14,7 @@ VitaCrypt is run by [[seller]], an individual based in [[country]] ("we"). [[sel
 
 ## 3. What we collect
 
-**Account.** Your email address, a hashed password, and which version of our privacy notice you accepted and when.
+**Account.** Your email address, a hashed password if you have one, and which version of our privacy notice you accepted and when.
 
 **Health data you add.** Lab results, DNA data, microbiome reports, body measurements, data from a phone, watch or scale (such as activity, sleep, heart rate and blood pressure), questionnaires, daily check-ins, habits, foods you avoid, and optional answers about hormones, periods and pregnancy.
 
@@ -104,7 +104,7 @@ Cancelling the subscription does not erase your data. Your account moves to the 
 ## 10. Your choices and rights
 
 - **Download:** Profile, "Download my data". Daily habit ticks and some technical logs are not in the file yet. Write to us if you want them.
-- **Erase:** Profile, "Permanently delete my health data". This deletes your health data and its encryption key and cannot be undone. What stays until you close the account: your email, the hashed password, the record of the consent you gave, and a count of AI use without health values.
+- **Erase:** Profile, "Permanently delete my health data". This deletes your health data and its encryption key and cannot be undone. What stays until you close the account: your email, the hashed password if you have one, the record of the consent you gave, and a count of AI use without health values.
 - **Correct:** in Profile, or write to us.
 - **Close your account:** write to [privacy@vitacrypt.xyz](mailto:privacy@vitacrypt.xyz).
 - **Withdraw consent:** erase the data or close the account. You can also remove one kind of data by writing to us.
