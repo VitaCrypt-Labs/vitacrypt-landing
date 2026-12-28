@@ -38,3 +38,6 @@
  .prose{font-size:18px}
  .prose figure.tall a{max-width:496px}
 }
+/* legal pages */
+.legal .toc{margin-top:20px;border-bottom:1px solid var(--line)}.legal .toc a{display:inline-flex;align-items:center;min-height:44px}
+.legal .prose{border-top:0;padding-top:8px;margin-top:8px}.legal .prose h2{font-size:24px}.legal .vs th{overflow-wrap:break-word}

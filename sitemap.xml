@@ -12,7 +12,7 @@
     </image:image>
   </url>
   <url>
-    <loc>https://vitacrypt.xyz/beta</loc>
+    <loc>https://vitacrypt.xyz/invite</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -54,6 +54,30 @@
       <image:loc>https://vitacrypt.xyz/img/og-preview-v6.jpg</image:loc>
       <image:title>VitaCrypt for Investors</image:title>
     </image:image>
+  </url>
+  <url>
+    <loc>https://vitacrypt.xyz/pricing</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://vitacrypt.xyz/terms</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://vitacrypt.xyz/privacy</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://vitacrypt.xyz/refund</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
   </url>
   <!-- blog:start -->
   <url>

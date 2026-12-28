@@ -8,8 +8,8 @@
   ],
   "rewrites": [
     {
-      "source": "/beta",
-      "destination": "/beta.html"
+      "source": "/invite",
+      "destination": "/invite.html"
     },
     {
       "source": "/agent",

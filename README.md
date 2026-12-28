@@ -10,7 +10,9 @@ Source of the [VitaCrypt](https://vitacrypt.xyz) website. VitaCrypt reads eight 
 | `agent.html` | [/agent](https://vitacrypt.xyz/agent) | The Lab Agent, step by step, with a video |
 | `platform.html` | [/platform](https://vitacrypt.xyz/platform) | Data sources and how research is checked |
 | `data.html` | [/data](https://vitacrypt.xyz/data) | What the app stores, what it sends and to whom |
-| `beta.html` | [/beta](https://vitacrypt.xyz/beta) | Beta conditions and application form |
+| `invite.html` | [/invite](https://vitacrypt.xyz/invite) | Request form for an invitation |
+| `pricing.html` | [/pricing](https://vitacrypt.xyz/pricing) | Free plan and subscription |
+| `terms.html`, `privacy.html`, `refund.html` | [/terms](https://vitacrypt.xyz/terms), [/privacy](https://vitacrypt.xyz/privacy), [/refund](https://vitacrypt.xyz/refund) | Legal pages, generated: see below |
 | `investor.html` | [/investor](https://vitacrypt.xyz/investor) | For investors |
 | `blog.html`, `blog/` | [/blog](https://vitacrypt.xyz/blog) | Articles, generated from `blog-src/` |
 | `press.html` | [/press](https://vitacrypt.xyz/press) | Descriptions, screenshots and logos |

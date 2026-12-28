@@ -79,7 +79,7 @@
 
 <!-- Fonts and shared styles (light only, tokens from the app) -->
 <link rel="preload" href="/assets/fonts/commissioner-v24-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/site.css?v=7">
+<link rel="stylesheet" href="/assets/site.css?v=8">
 <script src="/assets/site.js?v=6" defer></script>
 <style>
 .rail h3 .ic{display:none}
@@ -95,15 +95,15 @@
 </style>
 </head>
 <body>
-<header class="top"><div class="wrap"><a class="wm" href="/"><img src="/img/vitacrypt-mark.svg" alt="" width="24" height="24"><span>Vita<i>Crypt</i></span></a><nav aria-label="Main"><a href="/agent" aria-current="page">Lab Agent</a><a href="/platform.html">How it works</a><a href="/data">Your data</a><a href="/investor.html">Investors</a><a href="/blog">Blog</a></nav><a class="btn p" href="https://app.vitacrypt.xyz/demo">Try the demo</a><button class="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></header>
-<nav id="drawer" class="drawer" aria-label="Menu" hidden><a href="/agent">Lab Agent</a><a href="/platform.html">How it works</a><a href="/data">Your data</a><a href="/investor.html">Investors</a><a href="/beta">Apply for the beta</a><a href="/blog">Blog</a><a href="/press">Press kit</a><a class="btn p" href="https://app.vitacrypt.xyz/demo">Try the demo</a></nav>
+<header class="top"><div class="wrap"><a class="wm" href="/"><img src="/img/vitacrypt-mark.svg" alt="" width="24" height="24"><span>Vita<i>Crypt</i></span></a><nav aria-label="Main"><a href="/agent" aria-current="page">Lab Agent</a><a href="/platform.html">How it works</a><a href="/pricing">Pricing</a><a href="/data">Your data</a><a href="/investor.html">Investors</a><a href="/blog">Blog</a></nav><a class="btn p" href="https://app.vitacrypt.xyz/demo">Try the demo</a><button class="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div></header>
+<nav id="drawer" class="drawer" aria-label="Menu" hidden><a href="/agent">Lab Agent</a><a href="/platform.html">How it works</a><a href="/pricing">Pricing</a><a href="/data">Your data</a><a href="/investor.html">Investors</a><a href="/invite">Ask for an invitation</a><a href="/blog">Blog</a><a href="/press">Press kit</a><a class="btn p" href="https://app.vitacrypt.xyz/demo">Try the demo</a></nav>
 <main>
 <section class="hero"><div class="wrap split">
  <div>
   <h1>Your labs, followed up. Not just read once.</h1>
   <p class="lead">The Lab Agent reads each new blood test, compares it with your last one and your DNA, checks the research, and keeps a plan you can act on.</p>
-  <div class="cta"><a class="btn p big" href="https://app.vitacrypt.xyz/demo?start=agent">Try the live demo<small>Fictional person · no sign-up · deleted after 7 days</small></a><a class="tb" href="/beta">Apply for the beta</a></div>
-  <p class="cap">Early-stage, free beta in small groups.</p>
+  <div class="cta"><a class="btn p big" href="https://app.vitacrypt.xyz/demo?start=agent">Try the live demo<small>Fictional person · no sign-up · deleted after 7 days</small></a><a class="tb" href="/invite">Ask for an invitation</a></div>
+  <p class="cap">Early-stage. Accounts open by invitation.</p>
  </div>
  <div class="tile" style="margin-top:20px">
   <ul class="rows">
@@ -169,16 +169,16 @@
   <li><span class="sq"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h12M12 6l6 6-6 6"/></svg></span><div><h3>The seven steps send coded facts only</h3><p>To Anthropic's Claude, such as "vitamin D, low, steady". No name or exact values.</p></div></li>
   <li><span class="sq"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 6h14M5 12h14M5 18h9"/></svg></span><div><h3>Logs carry no content</h3><p>Which step ran and when. No values.</p></div></li>
   <li><span class="sq"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><div><h3>Encrypted at rest, with a key our server holds</h3><p>Not end-to-end. Delete destroys the key.</p></div></li>
-  <li><span class="sq"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></span><div><h3>Real labs open with the free beta</h3><p>Outside the EU and the UAE for now.</p></div></li>
+  <li><span class="sq"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></span><div><h3>Your own labs need an account</h3><p>By invitation for now.</p></div></li>
  </ul>
- <p class="note"><b>Zero data retention</b> is requested from the provider, not confirmed. Reading an uploaded lab is a separate Claude call; insight cards and the deep check send more. See <a href="/data">Your data</a>.</p>
+ <p class="note"><b>What Claude keeps.</b> Anthropic deletes what it receives within 30 days, by its own terms, and keeps it longer if its safety systems flag it. Reading an uploaded lab is a separate Claude call; insight cards and the deep check send more. See <a href="/data">Your data</a>.</p>
  <details><summary>Privacy in full</summary><div>
   <p><b>The demo is synthetic.</b> The live demo runs on a fictional person's data. Each visitor gets a private copy that is deleted after 7 days.</p>
-  <p><b>The model sees a coded minimum.</b> The Lab Agent's seven steps send coded facts only to the language model (Anthropic's Claude), such as "vitamin D, low, steady" and a gene code. No name, email, exact values or file text. Zero data retention terms are requested from the provider, not confirmed.</p>
+  <p><b>The model sees a coded minimum.</b> The Lab Agent's seven steps send coded facts only to the language model (Anthropic's Claude), such as "vitamin D, low, steady" and a gene code. No name, email, exact values or file text. Anthropic deletes what it receives within 30 days, by its own terms, and keeps it longer if its safety systems flag it.</p>
   <p><b>Reading an uploaded lab is a separate call.</b> The report text goes to Anthropic's Claude with lines we recognise as personal removed. Values, sex, age, test date and lab name stay, and the removal can miss an unlabelled name. Images are not sent.</p>
   <p><b>Logs carry no content.</b> The agent's step log records which step ran, when and how long it took. No values, no prompts.</p>
   <p><b>Encrypted at rest.</b> Health data is stored encrypted under a per-user key held by our server, which unwraps it to run the agent. Client-held keys are roadmap. Deleting your data destroys that key.</p>
-  <p><b>Real labs open with the free beta.</b> Uploading your own lab results opens to beta testers in small groups, outside the EU and the UAE until a data protection review is done. The demo cannot upload files.</p>
+  <p><b>Your own labs need an account.</b> Accounts open by invitation, first for people who live in Ontario, Alberta, Nova Scotia, New Brunswick, Prince Edward Island and New Zealand. The demo cannot upload files.</p>
   <p>Insight cards and the deep check send a fuller profile than these seven steps do. The table of what leaves the app is on <a href="/data">Your data</a>.</p>
  </div></details>
 </div></section>
@@ -203,8 +203,8 @@
  <details><summary>The demo in full</summary><div><p>Follow Alex, a fictional person with earlier synthetic lab results: a new lab arrives, the agent explains what it will do, replays a recorded research check, plans habits and questions, and eight weeks later checks whether the plan worked.</p></div></details>
 </div></section>
 
-<div class="close"><div><h2>Try it on a fictional person now. Use your own labs when you are invited.</h2><p class="cap">No sign-up for the demo. The beta is free, in small groups.</p></div>
- <div class="cta"><a class="btn p" href="https://app.vitacrypt.xyz/demo?start=agent">Try the live demo</a><a class="tb" href="/beta">Apply for the beta</a></div></div>
+<div class="close"><div><h2>Try it on a fictional person now. Use your own labs when you are invited.</h2><p class="cap">No sign-up for the demo. Accounts open by invitation.</p></div>
+ <div class="cta"><a class="btn p" href="https://app.vitacrypt.xyz/demo?start=agent">Try the live demo</a><a class="tb" href="/invite">Ask for an invitation</a></div></div>
 </main>
-<footer class="foot"><div class="wrap fg"><div><a class="wm" href="/"><img src="/img/vitacrypt-mark.svg" alt="" width="24" height="24"><span>Vita<i>Crypt</i></span></a><p class="tag">Your whole health in one profile.</p></div><nav class="fl" aria-label="Footer"><a href="/agent">Lab Agent</a><a href="/platform.html">How it works</a><a href="/data">Your data</a><a href="/beta">Beta</a><a href="/investor.html">Investors</a><a href="/blog">Blog</a><a href="/press">Press kit</a></nav><div class="fc"><a href="mailto:marketing@vitacrypt.xyz" title="marketing@vitacrypt.xyz"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Press</a><a href="mailto:investors@vitacrypt.xyz" title="investors@vitacrypt.xyz"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Investors</a><a href="https://x.com/vita_crypt" aria-label="VitaCrypt on X"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4l12 16h-4zM19 4l-6 7M5 20l6-7"/></svg></a><a href="https://t.me/paul_burg" aria-label="Paul Burg on Telegram"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4L3 11l6 2 2 6 3-4 5 4z"/></svg></a></div><p class="fd">Not medical advice. No diagnoses, never a dose chosen for you. Built by <a href="https://paulburg.com/">Paul Burg</a>.</p></div></footer></body>
+<footer class="foot"><div class="wrap fg"><div><a class="wm" href="/"><img src="/img/vitacrypt-mark.svg" alt="" width="24" height="24"><span>Vita<i>Crypt</i></span></a><p class="tag">Your whole health in one profile.</p></div><nav class="fl" aria-label="Footer"><a href="/agent">Lab Agent</a><a href="/platform.html">How it works</a><a href="/pricing">Pricing</a><a href="/data">Your data</a><a href="/invite">Invitation</a><a href="/investor.html">Investors</a><a href="/blog">Blog</a><a href="/press">Press kit</a></nav><nav class="fl lg" aria-label="Legal and support"><a href="/terms">Terms</a><a href="/privacy">Privacy</a><a href="/refund">Refunds</a><a href="mailto:support@vitacrypt.xyz">support@vitacrypt.xyz</a></nav><div class="fc"><a href="mailto:marketing@vitacrypt.xyz" title="marketing@vitacrypt.xyz"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Press</a><a href="mailto:investors@vitacrypt.xyz" title="investors@vitacrypt.xyz"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>Investors</a><a href="https://x.com/vita_crypt" aria-label="VitaCrypt on X"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h4l12 16h-4zM19 4l-6 7M5 20l6-7"/></svg></a><a href="https://t.me/paul_burg" aria-label="Paul Burg on Telegram"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 4L3 11l6 2 2 6 3-4 5 4z"/></svg></a></div><p class="fd">Not medical advice. No diagnoses, never a dose chosen for you. Built by <a href="https://paulburg.com/">Paul Burg</a>.</p></div></footer></body>
 </html>

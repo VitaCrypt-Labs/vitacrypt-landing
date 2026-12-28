@@ -5,7 +5,7 @@ description: How VitaCrypt's Lab Agent works: seven fixed steps on every blood t
 cover: /img/blog/vitacrypt-lab-agent/cover-atlas.png
 original: https://paulburg.com/blog/vitacrypt-lab-agent-checks-its-own-plan
 canonical: self
-note: Written in autumn 2026. Some details have changed since: see [Your data](/data) for what the app sends today, and [apply for the beta here](/beta).
+note: Written in autumn 2026. Some details have changed since: see [Your data](/data) for what the app sends today, and [ask for an invitation here](/invite).
 ---
 
 ## The first piece about VitaCrypt: seven fixed steps per blood test, research searched in the open, and a plan that gets graded when the next lab arrives
