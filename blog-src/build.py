@@ -2,7 +2,7 @@
 """Builds the blog from blog-src/*.md. Run from anywhere: python3 blog-src/build.py
 
 Writes blog.html, blog/<slug>.html and the blog parts of sitemap.xml and llms.txt.
-Header, footer, analytics and styles are taken from press.html, so they never drift.
+Header, footer and styles are taken from press.html, so they never drift.
 How to add an article: README.md, section Blog. Standard library only.
 """
 import html
@@ -290,7 +290,7 @@ def between(path, start, end, new):
 def main():
     press = (ROOT / "press.html").read_text(encoding="utf-8")
     shell = {
-        "head": cut(press, "<!-- Google Analytics 4 -->", '<script src="/assets/site.js', "press.html").rsplit("\n", 1)[0]
+        "head": cut(press, "<!-- Fonts and shared styles", '<script src="/assets/site.js', "press.html").rsplit("\n", 1)[0]
                 + "\n" + cut(press, '<script src="/assets/site.js', "</script>", "press.html"),
         "top": cut(press, '<header class="top">', "</header>", "press.html") + "\n"
                + cut(press, '<nav id="drawer"', "</nav>", "press.html").replace(' aria-current="page"', ""),

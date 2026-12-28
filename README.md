@@ -55,7 +55,7 @@ To add an article:
 
 There is no scheduling: a merged article goes live with the next production deploy, so merge on the publication day.
 
-The blog takes its header, footer and analytics from `press.html`. After changing those there, or bumping a version of `site.css`, run the command again. When `assets/blog.css` changes, raise its `?v=` in `blog-src/build.py`.
+The blog takes its header and footer from `press.html`. After changing those there, or bumping a version of `site.css`, run the command again. When `assets/blog.css` changes, raise its `?v=` in `blog-src/build.py`.
 
 ## Deploy
 
