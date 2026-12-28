@@ -5,7 +5,7 @@ description: A fictional person in New Delhi: a rising inflammation marker, two 
 cover: /img/blog/vitacrypt-genes-and-air/cover-atlas.png
 original: https://paulburg.com/blog/vitacrypt-genes-and-air-one-person-six-sources
 canonical: self
-note: Written in autumn 2026. Some details have changed since: see [Your data](/data) for what the app sends today, and [apply for the beta here](/beta).
+note: Written in autumn 2026. Some details have changed since: see [Your data](/data) for what the app sends today, and [ask for an invitation here](/invite).
 ---
 
 ## A rising inflammation marker, two gene variants and eight weeks of smog in New Delhi, and what VitaCrypt shows when it reads them together

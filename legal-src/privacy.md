@@ -1,0 +1,130 @@
+# Privacy policy
+
+This policy covers the app at app.vitacrypt.xyz and the website vitacrypt.xyz.
+
+Last updated: [[publication date]]
+
+## 1. In short
+
+You add health data. We store it encrypted on our server and use it to write insights for you. To write them, we send health data to Anthropic's Claude model, without your name or email. We do not sell your data or share it for advertising. You can download it or erase it yourself at any time.
+
+## 2. Who is responsible
+
+VitaCrypt is run by [[full legal name]], an individual based in [[country]] ("we"). [[full legal name]] decides how your data is used and is the person responsible for privacy here. Write to [privacy@vitacrypt.xyz](mailto:privacy@vitacrypt.xyz).
+
+## 3. What we collect
+
+**Account.** Your email address, a hashed password, and which version of our privacy notice you accepted and when.
+
+**Health data you add.** Lab results, DNA data, microbiome reports, body measurements, data from a phone, watch or scale (such as activity, sleep, heart rate and blood pressure), questionnaires, daily check-ins, habits, foods you avoid, and optional answers about hormones, periods and pregnancy.
+
+**About you.** Sex, birth year and height, if you give them or they are printed on what you add, and your city or approximate location if you share it.
+
+**What we work out from it.** Insights, reports, plans and their history.
+
+**Use of the app.** Events such as signing up, opening the app or adding a kind of data, without health values, and your ratings and feedback.
+
+**Subscription.** Your plan, its status and payment dates, which we receive from Paddle. We do not receive your full card number.
+
+**Website.** If you ask for an invitation, we store what you enter in the form. The website has no tracking scripts and sets no cookies. Cloudflare, which serves it, counts visits on its own servers.
+
+We read the files you upload and do not keep them. We keep the values read from them.
+
+## 4. Why we use it
+
+- To run VitaCrypt for you, including your account and subscription.
+- To write your insights, reports and plan. We use your health data because you explicitly agreed to it when you signed up. You can withdraw that at any time by erasing the data or closing your account. This does not undo what was already done with it.
+- To answer you, fix problems and keep the service secure.
+- To improve the app, using events that contain no health values, and the ratings and feedback you send.
+- To meet legal duties, such as accounting.
+
+We do not use your health data for advertising or to train AI models.
+
+## 5. AI processing
+
+VitaCrypt uses Claude, an AI model by Anthropic (United States), to read uploaded reports, write insights and check them against research.
+
+What is sent can be detailed: lab values and test dates, DNA variants, microbiome results, body measurements, check-ins, phone and watch data, questionnaire scores, habit names, foods you avoid, some of your answers about hormones, your sex and a 5-year age band. We do not add your name, email, account number, birth date, city or coordinates. We never send that you are pregnant, gave birth or breastfeed.
+
+Before the text of a report is sent, our software removes the lines it recognises as your name, birth date, address and contact details. This is automatic and can miss some. Your sex, age, the date of the test and the lab's name stay in that text, because the values are read against them. Words you type yourself, such as a habit name or a question to our Telegram bot, are sent as you wrote them, except emails and phone numbers we recognise in habit names. Images and the DNA file itself are not sent.
+
+Anthropic's commercial terms do not allow it to train models on this data. Anthropic [says](https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data) it deletes what it receives within 30 days, and keeps it for up to 2 years if its safety systems flag it as breaking its usage policy.
+
+The app does not make decisions that have a legal effect on you.
+
+## 6. Who else receives data
+
+| Who | What for | What they receive |
+|---|---|---|
+| Contabo (server in France) | Hosting | Everything we store. Section 8 says what is encrypted |
+| Cloudflare | Connection to the app and website, backups, email forwarding | What passes between your browser and our server, handled in transit; backups encrypted before they leave our server; emails you send us |
+| Anthropic | AI processing | See section 5 |
+| Paddle | Payments, tax, refunds | Payment details you give at checkout, and your email. No health data |
+| Google (Gmail) | Our mailbox | Emails you send us |
+| Research indexes (PubMed, Europe PMC, OpenAlex) | Finding studies | General search terms, without sex, age or numbers |
+| Variant databases (dbSNP, GWAS Catalog) | Looking up DNA variants | Variant IDs, without your genotype or name |
+| Air and weather services, OpenStreetMap | Local air, UV, weather and labs near you | Location rounded to about 1 km, or the city name you type |
+
+Some features send data only if you use them:
+
+- **Telegram reminders.** Telegram receives the names of your plan's everyday steps, your retest date and local air or weather notes, without lab values or marker names.
+- **Calendar link.** Your calendar app receives your plan steps and retest date.
+- **Clinician link.** Anyone with the link sees the items you chose to share.
+- **Your own AI assistant.** It can read your plan, but not your lab results or DNA.
+- **Ordering a lab test.** Junction, a lab-testing service, receives the name, birth date, sex, phone, email and address you enter, and the tests you order.
+
+Feedback you send reaches us through a Telegram bot, with your account number. If you sign up with an invite link, your email address reaches us the same way. Names of tests we do not support yet are sent to us without values and without who sent them.
+
+The app lists what it has sent under Profile, "What left VitaCrypt". Some literature searches are not in that list yet. The page [Your data](/data) shows each recipient, field by field.
+
+We may also disclose data if the law requires it, or to someone who takes over VitaCrypt. In that case we tell you first, and this policy continues to apply to your data.
+
+## 7. Where data is processed
+
+Our server is in France. Anthropic, Cloudflare, Google and some of the others process data in the United States or other countries, and we work on VitaCrypt from [[country]]. If you live in Canada or New Zealand, this means your data is stored and used outside your country, where privacy law may protect it differently and where courts or authorities may be able to demand it.
+
+## 8. How it is protected
+
+Health values are encrypted on our server with a separate key for each account, and connections use HTTPS. The keys are on the same server. So the software, and the person who runs it, can technically read your data, and someone who broke into the server could reach both. We read your data only to run the app and to fix problems you report.
+
+Some details are stored without this encryption: your account email, habit names, dates from the older cycle tracker, if you used it, the type and date of each record (which test it was, without the result), file names, tests you ordered and repeat dates, a summary score and variant count from your DNA file, air readings for your area, and the log of what left the app.
+
+No system is completely safe. If a breach puts you at risk of serious harm, we tell you and the privacy regulator as soon as we can, as the law requires.
+
+## 9. How long we keep it
+
+- Health data: until you erase it or close your account.
+- Backups: up to 35 days. A backup made before you erased your data still holds it, encrypted, for that time.
+- Account email: until you close your account.
+- Requests for an invitation that we did not accept: 6 months.
+- Payment records: as long as tax and accounting law requires.
+
+Cancelling the subscription does not erase your data. Your account moves to the free plan and the data stays until you erase it.
+
+## 10. Your choices and rights
+
+- **Download:** Profile, "Download my data".
+- **Erase:** Profile, "Permanently delete my health data". This deletes your health data and its encryption key and cannot be undone. Your account email stays until you close the account.
+- **Correct:** in Profile, or write to us.
+- **Close your account:** write to [privacy@vitacrypt.xyz](mailto:privacy@vitacrypt.xyz).
+- **Withdraw consent:** erase the data or close the account. You can also remove one kind of data by writing to us.
+
+You can ask what we hold about you and to whom we gave it. Write to [privacy@vitacrypt.xyz](mailto:privacy@vitacrypt.xyz). We answer within 20 working days.
+
+If our answer does not satisfy you, you can complain to a regulator:
+
+- Canada: the [Office of the Privacy Commissioner of Canada](https://www.priv.gc.ca), and in Alberta the [Information and Privacy Commissioner of Alberta](https://oipc.ab.ca);
+- New Zealand: the [Office of the Privacy Commissioner](https://www.privacy.org.nz);
+- elsewhere: your local data protection authority.
+
+## 11. Cookies and similar storage
+
+The app uses your browser's storage to keep you signed in and remember your settings. The website sets no cookies.
+
+## 12. Age and region
+
+VitaCrypt is for people aged 18 or older. The [Terms](/terms) list where accounts are open. It is not offered to people who live in the European Union or the United Arab Emirates.
+
+## 13. Changes
+
+If we change what we do with your data, we update this policy and ask you again in the app before anything new happens.

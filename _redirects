@@ -21,3 +21,6 @@
 /img/app/d-learn.jpg /img/app/a-learn.jpg 302
 /img/app/d-doctor.jpg /img/app/a-doctor.jpg 302
 /img/app/d-outbound.jpg /img/app/a-outbound.jpg 302
+# 28.12.2026: the application page moved; old links keep working
+/beta /invite 301
+/beta.html /invite 301

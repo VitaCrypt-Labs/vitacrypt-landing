@@ -3,6 +3,9 @@
 # Usage: CLOUDFLARE_API_TOKEN=... ./deploy-pages.sh [branch]   (branch=main → production)
 set -euo pipefail
 cd "$(dirname "$0")"
+if [ "${1:-preview}" = main ] && grep -lE 'class="todo"|\[\[' ./*.html; then
+  echo "Production refused: the pages above still have placeholders (see legal-src/)." >&2; exit 1
+fi
 OUT=$(mktemp -d)
 trap 'rm -rf "$OUT"' EXIT
 # Same file set Vercel served: repo minus .vercelignore entries, functions, configs.
