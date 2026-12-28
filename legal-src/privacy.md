@@ -18,13 +18,13 @@ VitaCrypt is run by [[seller]], an individual based in [[country]] ("we"). [[sel
 
 [[You can sign in in three ways:]]
 
-- **A code by email.** It works for 10 minutes. We keep only a hashed copy of the code.
+- **A code by email.** It works for 10 minutes. We keep only a hashed copy of the code. Our email does not reach Outlook, Hotmail, Live and MSN addresses, so if you use one, the app offers Google or Telegram instead.
 - **Google.** We receive your email address and your Google account number. We do not ask for your name.
 - **Telegram.** Our bot receives your Telegram account number, name, username and language. For signing in we keep only a hashed copy of the number. We do not ask for your phone number or photo. We still ask for an email address, so that we can write to you about a data breach or new terms.
 
 Accounts opened before these options may also have a password, which we keep only in hashed form.
 
-**Waiting list.** If VitaCrypt is not open where you live, you can leave your country and, if you want, your email address, and we write to you once when it opens.
+**Waiting list.** If VitaCrypt is not open where you live, you can leave your country and, if you want, your email address. We use the address for one message, when VitaCrypt opens there, and you can ask us to remove it sooner.
 
 **Health data you add.** Lab results, DNA data, microbiome reports, body measurements, data from a phone, watch or scale (such as activity, sleep, heart rate and blood pressure), questionnaires, daily check-ins, habits, foods you avoid, and optional answers about hormones, periods and pregnancy.
 
@@ -99,7 +99,7 @@ Our server is in France. Anthropic, Cloudflare, Google and some of the others pr
 
 Health values are encrypted on our server with a separate key for each account, and connections use HTTPS. The keys are on the same server. So the software, and the person who runs it, can technically read your data, and someone who broke into the server could reach both. We read your data only to run the app and to fix problems you report.
 
-You stay signed in for 7 days, then the app asks you to sign in again.
+The app signs you out after 7 days without a visit, and after 90 days in any case. You can sign out on all your devices at any time.
 
 Some details are stored without this encryption: your account email, which ways to sign in you use, email addresses on the waiting list, habit names, dates from the older cycle tracker, if you used it, the type and date of each record (which test it was, without the result), file names, tests you ordered and repeat dates, a summary score and variant count from your DNA file, which kinds of plan alerts you had (without the numbers), air readings for your area, and the log of what left the app.
 
