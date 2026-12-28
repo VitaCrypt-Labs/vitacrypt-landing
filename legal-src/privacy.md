@@ -26,7 +26,7 @@ VitaCrypt is run by [[seller]], an individual based in [[country]] ("we"). [[sel
 
 **Subscription.** Your plan, its status and payment dates, which we receive from Paddle. We do not receive your full card number.
 
-**Website.** If you ask for an invitation, we store what you enter in the form. The website has no tracking scripts and sets no cookies. Cloudflare, which serves it, counts visits on its own servers.
+**Website.** If you ask for an invitation, we store what you enter in the form, and a copy, including your name and email, reaches us through our Telegram bot. The website has no tracking scripts and sets no cookies. Cloudflare, which serves it, counts visits on its own servers.
 
 We read the files you upload and do not keep them. We keep the values read from them.
 
@@ -44,7 +44,7 @@ We do not use your health data for advertising or to train AI models.
 
 VitaCrypt uses Claude, an AI model by Anthropic (United States), to read uploaded reports, write insights and check them against research.
 
-What is sent can be detailed: lab values and test dates, DNA variants, microbiome results, body measurements, check-ins, phone and watch data, questionnaire scores, habit names, foods you avoid, some of your answers about hormones, your sex and a 5-year age band. We do not add your name, email, account number, birth date, city or coordinates. We never send that you are pregnant, gave birth or breastfeed.
+What is sent can be detailed: lab values and test dates, DNA variants, microbiome results, body measurements, check-ins, phone and watch data, questionnaire scores, habit names, foods you avoid, some of your answers about hormones, your sex and a 5-year age band. We do not add your name, email, account number, birth date, city or coordinates. If you tell the app that you are pregnant, gave birth or breastfeed, we do not send that answer. If a report you upload or words you type say so, that text can be sent.
 
 Before the text of a report is sent, our software removes the lines it recognises as your name, birth date, address and contact details. This is automatic and can miss some. Your sex, age, the date of the test and the lab's name stay in that text, because the values are read against them. Words you type yourself, such as a habit name or a question to our Telegram bot, are sent as you wrote them, except emails and phone numbers we recognise in habit names. Images and the DNA file itself are not sent.
 
@@ -61,17 +61,17 @@ The app does not make decisions that have a legal effect on you.
 | Anthropic | AI processing | See section 5 |
 | Paddle | Payments, tax, refunds | Payment details you give at checkout, and your email. No health data |
 | Google (Gmail) | Our mailbox | Emails you send us |
-| Research indexes (PubMed, Europe PMC, OpenAlex) | Finding studies | General search terms, without sex, age or numbers |
+| Research indexes (PubMed, Europe PMC, OpenAlex) | Finding studies | Search terms such as a gene, a marker or a condition from your profile, without your name, sex, age or numbers |
 | Variant databases (dbSNP, GWAS Catalog) | Looking up DNA variants | Variant IDs, without your genotype or name |
 | Air and weather services, OpenStreetMap | Local air, UV, weather and labs near you | Location rounded to about 1 km, or the city name you type |
 
 Some features send data only if you use them:
 
-- **Telegram reminders.** Telegram receives the names of your plan's everyday steps, your retest date and local air or weather notes, without lab values or marker names.
-- **Calendar link.** Your calendar app receives your plan steps and retest date.
+- **Telegram reminders.** Telegram receives the names of your plan's everyday steps, on how many days you did them, your retest date and local air or weather notes, without lab values or marker names.
+- **Calendar link.** Your calendar app receives your plan steps and retest date. If you turn on full titles, it also receives the names of the tests.
 - **Clinician link.** Anyone with the link sees the items you chose to share.
 - **Your own AI assistant.** It can read your plan, but not your lab results or DNA.
-- **Ordering a lab test.** Junction, a lab-testing service, receives the name, birth date, sex, phone, email and address you enter, and the tests you order.
+- **Trial lab order.** The order screen works with a US test system, and no real test is made. If you try it, Junction, the company that runs the system, receives the name, birth date, sex, phone, email and address you enter, and the tests you chose.
 
 Feedback you send reaches us through a Telegram bot, with your account number. If you sign up with an invite link, your email address reaches us the same way. Names of tests we do not support yet are sent to us without values and without who sent them.
 
@@ -87,7 +87,7 @@ Our server is in France. Anthropic, Cloudflare, Google and some of the others pr
 
 Health values are encrypted on our server with a separate key for each account, and connections use HTTPS. The keys are on the same server. So the software, and the person who runs it, can technically read your data, and someone who broke into the server could reach both. We read your data only to run the app and to fix problems you report.
 
-Some details are stored without this encryption: your account email, habit names, dates from the older cycle tracker, if you used it, the type and date of each record (which test it was, without the result), file names, tests you ordered and repeat dates, a summary score and variant count from your DNA file, air readings for your area, and the log of what left the app.
+Some details are stored without this encryption: your account email, habit names, dates from the older cycle tracker, if you used it, the type and date of each record (which test it was, without the result), file names, tests you ordered and repeat dates, a summary score and variant count from your DNA file, which kinds of plan alerts you had (without the numbers), air readings for your area, and the log of what left the app.
 
 No system is completely safe. If a breach puts you at risk of serious harm, we tell you and the privacy regulator as soon as we can, as the law requires.
 
@@ -103,8 +103,8 @@ Cancelling the subscription does not erase your data. Your account moves to the 
 
 ## 10. Your choices and rights
 
-- **Download:** Profile, "Download my data".
-- **Erase:** Profile, "Permanently delete my health data". This deletes your health data and its encryption key and cannot be undone. Your account email stays until you close the account.
+- **Download:** Profile, "Download my data". Daily habit ticks and some technical logs are not in the file yet. Write to us if you want them.
+- **Erase:** Profile, "Permanently delete my health data". This deletes your health data and its encryption key and cannot be undone. What stays until you close the account: your email, the hashed password, the record of the consent you gave, and a count of AI use without health values.
 - **Correct:** in Profile, or write to us.
 - **Close your account:** write to [privacy@vitacrypt.xyz](mailto:privacy@vitacrypt.xyz).
 - **Withdraw consent:** erase the data or close the account. You can also remove one kind of data by writing to us.

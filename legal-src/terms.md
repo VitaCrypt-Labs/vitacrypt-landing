@@ -19,7 +19,7 @@ You add your own health data, such as lab reports, a DNA file, body measurements
 - shows what public databases say about some of your DNA variants, including a few that can change how people respond to certain medicines, so that you can raise it with a doctor or pharmacist;
 - suggests everyday habits, a date to repeat a lab test and questions to take to your doctor.
 
-VitaCrypt is software. Neither the free plan nor the subscription includes medical consultations, lab tests or supplements. If the app lets you order a lab test, a separate laboratory service provides it under its own terms.
+VitaCrypt is software. Neither the free plan nor the subscription includes medical consultations, lab tests or supplements. The app has a trial screen for ordering a lab test. It does not order a real one.
 
 ## 3. Not medical advice
 
@@ -42,7 +42,7 @@ You must be 18 or older and have an invitation. Accounts are open to people who 
 - Canada: Ontario, Alberta, Nova Scotia, New Brunswick and Prince Edward Island;
 - New Zealand.
 
-If we invited you before these terms were published and you live elsewhere, you can keep your account, unless you live in the European Union or the United Arab Emirates. Anyone can open the [demo](https://app.vitacrypt.xyz/demo), which uses a fictional person.
+People we invited earlier from other places can keep their accounts. We do not offer VitaCrypt in the European Union or the United Arab Emirates. Anyone can open the [demo](https://app.vitacrypt.xyz/demo), which uses a fictional person.
 
 ## 7. Your account and your data
 
