@@ -41,7 +41,11 @@ def body(md, where):
 
     def flush():
         if plain:
-            out.append(blog.body_html("\n\n".join(plain), where)[1])
+            lead, rest = blog.body_html("\n\n".join(plain), where)
+            if lead:  # the blog takes an opening "## " line for the lead; here it is a heading
+                hid = re.sub(r"[^a-z0-9]+", "-", lead.lower()).strip("-")
+                out.append(f'<h2 id="{hid}">{blog.inline(lead, where)}</h2>')
+            out.append(rest)
             plain.clear()
     for block in re.split(r"\n\s*\n", md.strip()):
         if block.startswith("|"):
@@ -69,12 +73,15 @@ def main():
         title, intro, updated, rest = re.fullmatch(
             r"# ([^\n]+)\n\n([^\n]+)\n\n(Last updated: [^\n]+)\n\n(.*)", text, re.S).groups()
         content = body(rest, where)
+        ids = re.findall(r'<h2 id="([^"]+)">', content)
+        if len(ids) != len(re.findall(r"^## ", rest, re.M)) or len(set(ids)) != len(ids):
+            blog.stop(f"{where}: a heading was lost or repeated")
         toc = "".join(f'<li><a href="#{i}">{t}</a></li>' for i, t in re.findall(r'<h2 id="([^"]+)">(.*?)</h2>', content))
         main_html = f"""<article class="wrap post legal">
 <header>
  <h1>{html.escape(title)}</h1>
  <p class="lead">{blog.inline(intro, where)}</p>
- <p class="by">{blog.inline(updated, where)}</p>
+ <p class="by"><span>{blog.inline(updated, where)}</span></p>
 </header>
 <details class="toc"><summary>Contents</summary><div><ul>{toc}</ul></div></details>
 <div class="prose">
