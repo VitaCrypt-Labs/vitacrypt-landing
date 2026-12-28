@@ -14,7 +14,17 @@ VitaCrypt is run by [[seller]], an individual based in [[country]] ("we"). [[sel
 
 ## 3. What we collect
 
-**Account.** Your email address, a hashed password if you have one, and which version of our privacy notice you accepted and when.
+**Account.** Your email address, how you sign in, and which version of our privacy notice you accepted and when.
+
+[[You can sign in in three ways:]]
+
+- **A code by email.** It works for 10 minutes. We keep only a hashed copy of the code.
+- **Google.** We receive your email address and your Google account number. We do not ask for your name.
+- **Telegram.** Our bot receives your Telegram account number, name, username and language. For signing in we keep only a hashed copy of the number. We do not ask for your phone number or photo. We still ask for an email address, so that we can write to you about a data breach or new terms.
+
+Accounts opened before these options may also have a password, which we keep only in hashed form.
+
+**Waiting list.** If VitaCrypt is not open where you live, you can leave your country and, if you want, your email address, and we write to you once when it opens.
 
 **Health data you add.** Lab results, DNA data, microbiome reports, body measurements, data from a phone, watch or scale (such as activity, sleep, heart rate and blood pressure), questionnaires, daily check-ins, habits, foods you avoid, and optional answers about hormones, periods and pregnancy.
 
@@ -60,13 +70,15 @@ The app does not make decisions that have a legal effect on you.
 | Cloudflare | Connection to the app and website, backups, email forwarding | What passes between your browser and our server, handled in transit; backups encrypted before they leave our server; emails you send us |
 | Anthropic | AI processing | See section 5 |
 | Paddle | Payments, tax, refunds | Payment details you give at checkout, and your email. No health data |
-| Google (Gmail) | Our mailbox | Emails you send us |
+| Google | Our mailbox (Gmail) | Emails you send us |
 | Research indexes (PubMed, Europe PMC, OpenAlex) | Finding studies | Search terms such as a gene, a marker or a condition from your profile, without your name, sex, age or numbers |
 | Variant databases (dbSNP, GWAS Catalog) | Looking up DNA variants | Variant IDs, without your genotype or name |
 | Air and weather services, OpenStreetMap | Local air, UV, weather and labs near you | Location rounded to about 1 km, or the city name you type |
 
 Some features send data only if you use them:
 
+- **Google sign-in.** Google learns that you signed in to VitaCrypt and when. It receives no health data from us.
+- **Telegram sign-in.** Telegram sees that you wrote to the VitaCrypt bot and when, and the message with your sign-in code. That message has no health data.
 - **Telegram reminders.** Telegram receives the names of your plan's everyday steps, on how many days you did them, your retest date and local air or weather notes, without lab values or marker names.
 - **Calendar link.** Your calendar app receives your plan steps and retest date. If you turn on full titles, it also receives the names of the tests.
 - **Clinician link.** Anyone with the link sees the items you chose to share.
@@ -87,7 +99,9 @@ Our server is in France. Anthropic, Cloudflare, Google and some of the others pr
 
 Health values are encrypted on our server with a separate key for each account, and connections use HTTPS. The keys are on the same server. So the software, and the person who runs it, can technically read your data, and someone who broke into the server could reach both. We read your data only to run the app and to fix problems you report.
 
-Some details are stored without this encryption: your account email, habit names, dates from the older cycle tracker, if you used it, the type and date of each record (which test it was, without the result), file names, tests you ordered and repeat dates, a summary score and variant count from your DNA file, which kinds of plan alerts you had (without the numbers), air readings for your area, and the log of what left the app.
+You stay signed in for 7 days, then the app asks you to sign in again.
+
+Some details are stored without this encryption: your account email, which ways to sign in you use, email addresses on the waiting list, habit names, dates from the older cycle tracker, if you used it, the type and date of each record (which test it was, without the result), file names, tests you ordered and repeat dates, a summary score and variant count from your DNA file, which kinds of plan alerts you had (without the numbers), air readings for your area, and the log of what left the app.
 
 No system is completely safe. If a breach puts you at risk of serious harm, we tell you and the privacy regulator as soon as we can, as the law requires.
 
@@ -95,7 +109,9 @@ No system is completely safe. If a breach puts you at risk of serious harm, we t
 
 - Health data: until you erase it or close your account.
 - Backups: up to 35 days. A backup made before you erased your data still holds it, encrypted, for that time.
-- Account email: until you close your account.
+- Account email and ways to sign in: until you close your account. If you disconnect Telegram, we delete the copy of its number at once.
+- The record of the consents you gave: 24 months after you close your account.
+- Waiting list: until we have written to you, or 12 months, whichever comes first.
 - Requests for an invitation that we did not accept: 6 months.
 - Payment records: as long as tax and accounting law requires.
 
@@ -104,7 +120,7 @@ Cancelling the subscription does not erase your data. Your account moves to the 
 ## 10. Your choices and rights
 
 - **Download:** Profile, "Download my data". Daily habit ticks and some technical logs are not in the file yet. Write to us if you want them.
-- **Erase:** Profile, "Permanently delete my health data". This deletes your health data and its encryption key and cannot be undone. What stays until you close the account: your email, the hashed password if you have one, the record of the consent you gave, and a count of AI use without health values.
+- **Erase:** Profile, "Permanently delete my health data". This deletes your health data and its encryption key and cannot be undone. What stays until you close the account: your email, how you sign in, the record of the consent you gave, and a count of AI use without health values.
 - **Correct:** in Profile, or write to us.
 - **Close your account:** write to [privacy@vitacrypt.xyz](mailto:privacy@vitacrypt.xyz).
 - **Withdraw consent:** erase the data or close the account. You can also remove one kind of data by writing to us.
@@ -127,4 +143,4 @@ VitaCrypt is for people aged 18 or older. The [Terms](/terms) list where account
 
 ## 13. Changes
 
-If we change what we do with your data, we update this policy and ask you again in the app before anything new happens.
+If we change what we do with your data, we update this policy and ask you again in the app before anything new happens. Important messages, such as new terms or a data breach, also appear in the app, in case an email does not reach you.

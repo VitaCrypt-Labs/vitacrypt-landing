@@ -47,7 +47,7 @@ People we invited earlier from other places can keep their accounts. We do not o
 ## 7. Your account and your data
 
 - Add only your own data. Do not add another person's lab results, DNA file or other health data, including a child's or a relative's.
-- Keep the ways you sign in private, such as a password or a code, and tell us if you think someone else has used your account.
+- [[You sign in with a code we email you, with Google or with Telegram.]] Never give a sign-in code to anyone, keep the email, Google or Telegram account you use secure, and tell us if you think someone else has used your account.
 - Your data stays yours. You allow us to store and process it only to run VitaCrypt for you, as the Privacy Policy describes.
 
 ## 8. DNA
