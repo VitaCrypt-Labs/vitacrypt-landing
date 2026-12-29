@@ -186,8 +186,9 @@ def page(shell, *, title, desc, url, canonical, image, size, og_type, ld, main, 
 <meta name="description" content="{esc(desc)}">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="{esc(canonical)}">
+<link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48">
 <link rel="icon" type="image/svg+xml" href="/img/vitacrypt-mark.svg">
-<link rel="icon" type="image/png" href="/img/vitacrypt-mark-512.png">
+<link rel="icon" type="image/png" sizes="512x512" href="/img/vitacrypt-mark-512.png">
 <meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="VitaCrypt">
 <meta property="og:url" content="{esc(url)}">
