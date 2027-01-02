@@ -172,10 +172,10 @@
   <li><span class="sq"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></span><div><h3>Encrypted at rest, with a key our server holds</h3><p>Not end-to-end. Delete destroys the key.</p></div></li>
   <li><span class="sq"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg></span><div><h3>Real labs open with the free beta</h3><p>Outside the EU and the UAE for now.</p></div></li>
  </ul>
- <p class="note"><b>Zero data retention</b> is requested from the provider, not confirmed. Reading an uploaded lab is a separate Claude call; insight cards and the deep check send more. See <a href="/data">Your data</a>.</p>
+ <p class="note"><b>What Claude keeps.</b> Anthropic deletes what it receives within 30 days, by its own terms, and keeps it longer if its safety systems flag it. Reading an uploaded lab is a separate Claude call; insight cards and the deep check send more. See <a href="/data">Your data</a>.</p>
  <details><summary>Privacy in full</summary><div>
   <p><b>The demo is synthetic.</b> The live demo runs on a fictional person's data. Each visitor gets a private copy that is deleted after 7 days.</p>
-  <p><b>The model sees a coded minimum.</b> The Lab Agent's seven steps send coded facts only to the language model (Anthropic's Claude), such as "vitamin D, low, steady" and a gene code. No name, email, exact values or file text. Zero data retention terms are requested from the provider, not confirmed.</p>
+  <p><b>The model sees a coded minimum.</b> The Lab Agent's seven steps send coded facts only to the language model (Anthropic's Claude), such as "vitamin D, low, steady" and a gene code. No name, email, exact values or file text. Anthropic deletes what it receives within 30 days, by its own terms, and keeps it longer if its safety systems flag it.</p>
   <p><b>Reading an uploaded lab is a separate call.</b> The report text goes to Anthropic's Claude with lines we recognise as personal removed. Values, sex, age, test date and lab name stay, and the removal can miss an unlabelled name. Images are not sent.</p>
   <p><b>Logs carry no content.</b> The agent's step log records which step ran, when and how long it took. No values, no prompts.</p>
   <p><b>Encrypted at rest.</b> Health data is stored encrypted under a per-user key held by our server, which unwraps it to run the agent. Client-held keys are roadmap. Deleting your data destroys that key.</p>

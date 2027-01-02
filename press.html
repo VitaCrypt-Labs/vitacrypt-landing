@@ -90,7 +90,7 @@
   <li class="chip sm on-sur"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="4" width="12" height="17" rx="2"/><path d="M9.500 9h5M9.500 13h5M9.500 17h3"/></svg>Surveys</li>
   <li class="chip sm on-air"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 3v2M12 19v2M3 12h2M19 12h2M5.600 5.600l1.400 1.400M17 17l1.400 1.400M5.600 18.400L7 17M17 7l1.400-1.400"/></svg>Air &amp; UV</li>
  </ul>
- <p class="cap">Wearable data today: an Apple Health export file, a screenshot of your Health or band app that you confirm, or values you type. A phone app that reads Apple Health and Health Connect after one tap is being prepared.</p>
+ <p class="cap">Wearable data today: an Apple Health export file, a screenshot of your Health or band app that you confirm, or values you type. A phone app that reads Apple Health and Health Connect by itself is planned.</p>
 
  <h3 style="margin-top:32px">Research</h3>
  <div class="cta" style="margin-top:12px"><span class="ev c">Cited</span><span class="ev h">Hypothesis</span><span class="ev a">Ask your clinician</span></div>
@@ -104,13 +104,13 @@
 
  <ul class="rows">
   <li><span class="sq"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3 8-8M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h9"/></svg></span><div><h3>Actions</h3><p>Retest reminders, labs nearby, a repeat lab order (US sandbox), a private link for a clinician. Each one needs the person's tap. In the demo, orders and lab listings are simulated.</p></div></li>
-  <li><span class="sq"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3"/></svg></span><div><h3>Privacy</h3><p>Health data is encrypted at rest under a per-user key held by our server, which is not end-to-end encryption; deleting data destroys the key. Zero data retention terms are requested from the model provider, not confirmed. <a href="/data">What happens to your data</a>.</p></div></li>
+  <li><span class="sq"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M17 6l3 3"/></svg></span><div><h3>Privacy</h3><p>Health data is encrypted at rest under a per-user key held by our server, which is not end-to-end encryption; deleting data destroys the key. Anthropic deletes what it receives within 30 days, by its own terms, and keeps it longer if its safety systems flag it. <a href="/data">What happens to your data</a>.</p></div></li>
   <li><span class="sq"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16v.5"/></svg></span><div><h3>Limits</h3><p>Not medical advice and not a medical device. No diagnoses.</p></div></li>
  </ul>
  <details><summary>Full wording: privacy and limits</summary><div>
   <p>The Lab Agent's seven steps send coded facts only to the language model, never a name, file or exact values. Reading an uploaded lab is a separate step: the report text goes to Anthropic's Claude with lines we recognise as personal removed. Values, sex, age, test date and lab name stay, and the removal can miss a name printed without a label.</p>
   <p>Insight cards and the deep check send a fuller profile than the Lab Agent: lab and body values, DNA variants, symptoms, questionnaire scores, sex and a 5-year age band, but no name, email, city or coordinates.</p>
-  <p>Health data is encrypted at rest under a per-user key held by our server. The server unwraps that key to run the agent; client-held keys are roadmap. Deleting data destroys that key. Zero data retention terms are requested from the model provider, not confirmed.</p>
+  <p>Health data is encrypted at rest under a per-user key held by our server. The server unwraps that key to run the agent; client-held keys are roadmap. Deleting data destroys that key. Anthropic deletes what it receives within 30 days, by its own terms, and keeps it longer if its safety systems flag it.</p>
   <p>Supplements appear only as official reference values with their source, never as a dose.</p>
  </div></details>
 </div></section>
